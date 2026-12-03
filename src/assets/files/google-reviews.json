@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T04:27:15.846Z",
+  "updatedAt": "2026-12-03T04:33:24.162Z",
   "reviews": [
     {
       "position": 1,
@@ -29,6 +29,7 @@
       "likes": 0,
       "response": {
         "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-07-17T15:15:46Z",
         "snippet": "Wauw… hier doe je het voor! 🙏\n\nJoachim en zijn vriendin zijn helemaal vanuit Denemarken naar mijn studio gekomen voor een hand- en polstattoo. Dat iemand zoveel vertrouwen in mij heeft, blijft bijzonder.\n\nBedankt voor deze geweldige woorden en het vertrouwen. Hopelijk zie ik jullie snel weer terug in Nederland! 🇳🇱🇩🇰",
         "extracted_snippet": {
           "original": "Wauw… hier doe je het voor! 🙏\n\nJoachim en zijn vriendin zijn helemaal vanuit Denemarken naar mijn studio gekomen voor een hand- en polstattoo. Dat iemand zoveel vertrouwen in mij heeft, blijft bijzonder.\n\nBedankt voor deze geweldige woorden en het vertrouwen. Hopelijk zie ik jullie snel weer terug in Nederland! 🇳🇱🇩🇰",
@@ -44,8 +45,8 @@
       "iso_date": "2026-08-09T15:45:14Z",
       "iso_date_of_last_edit": "2026-08-09T15:45:14Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLdEQ4TAu0DsF_YJWq5lYMNb1t87bswymWJqML79HMQeOephQ5zSshKZ68Yr5ZJm2Bt1ikoWWCX-wd75PhMLPW737vFSRxpR2rzf0EOJDa2wt5EXXWIrHlC28xySr6b2vz2TGLutY48OD14=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLe8AH0phR_Pzwtwbo5ONV4Zfrm_21jlFZf5-d60Hv9jDJBtj6u7aa2aW4Rhyp7xhvyBYSeeFMon5kp25PgGjilujq-f3aeQhuPQbFuVZcsjoD74EPuxcQMZyGWyJCVbsi937OHM6XiRbo8n=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdOOL7Plx24mVoPCaoSmR6fLpfLSb4AlbCace3UpInzldvUWAuHuQB5LwChqGZL6BXaX33lN_IWeqJcHRDmvC4Yfd9Xu8XRC_HnfepYSKkXLoa2mjOK6vqXHAnEAeZcmo91jV424TQ8e7g=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdvYrVhXcL7UW4ylLwRAvVGBfLJ30F_JOSThIrpialyqjNj4q4Lz9DWIqvVqftQeGJCRGNTDQU5uoHI4sPwE4WFX3S1i_ZQO6XEFWeyLTYwSdjX3HUj_s4Zbfb_N_N4Kxq22xKH0wwg8E_k=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oMFRFTjRZVU5wWTI4M2FVRkNNbXhtVW1aTVFuYxAB",
@@ -68,6 +69,7 @@
       "likes": 0,
       "response": {
         "date": "3 months ago",
+        "iso_date_of_last_edit": "2026-08-09T16:23:40Z",
         "snippet": "Carl, ontzettend bedankt voor deze mooie en uitgebreide review! 🙏\nSuper om te horen dat je voor de tweede keer met zo’n goed gevoel bij mij bent gekomen en vooral dat je zo blij bent met het eindresultaat.\n\nIk vond het weer een ontzettend gezellige sessie en heb met veel plezier aan je tattoo gewerkt. Bedankt voor je vertrouwen, de gezelligheid en natuurlijk tot de volgende! 😎🎸🤘\n\nGroet,\nGuido | OOTTAT Tattoo",
         "extracted_snippet": {
           "original": "Carl, ontzettend bedankt voor deze mooie en uitgebreide review! 🙏\nSuper om te horen dat je voor de tweede keer met zo’n goed gevoel bij mij bent gekomen en vooral dat je zo blij bent met het eindresultaat.\n\nIk vond het weer een ontzettend gezellige sessie en heb met veel plezier aan je tattoo gewerkt. Bedankt voor je vertrouwen, de gezelligheid en natuurlijk tot de volgende! 😎🎸🤘\n\nGroet,\nGuido | OOTTAT Tattoo",
@@ -79,12 +81,12 @@
       "position": 3,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21Ga1ZqbHBMVjlXTm1KU1VXTlRWa1JIZDFGVU5WRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmFkVjlpLV9WNmJSUWNTVkRHd1FUNVE%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "5 months ago",
+      "date": "6 months ago",
       "iso_date": "2026-05-31T08:45:57Z",
       "iso_date_of_last_edit": "2026-05-31T08:45:57Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLciCZ71X5s7U-2N92i3QoM7j0eU1TKF7TlfRomRWLv5i6KYpllI5fX5NRTelmjxl2rgXZUz0XxlqY37Y6BytVMzJR84H6taLOb3nnWLzO1VnQPYR1Y6NkCPcwWb5IzwPDOZAyD-VgRGy_s=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLdtVJoCS0Bc-nrlaFVEm8o8dqTFuPuyKDCE9Famjjt2zEsMnedI_72BE2e9yERJ8j8BjT4uuBtfZ7-kkeZrgEsv13i_sVw9vJ9LupC-bqL69K1cTndO-Mj-iDShoFxwPsTog-AFlWoWEsNi=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeZbu6_hry8-qdXlpWGHwBtf1j5Lmxkq9X9nx6_pk7tfPCvIEkt94D7uwbMLlf08EHeRLgyvEzhnmRlC914bMIianUsXkXKrvC3kftaGwR2FpR06trUYpFIfBnkaSkMCpA0Y1aP-vO4yIM=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdmtOlypsRQopPyUbozIjMkvQGPgmtZ1Y4xgp7-SFiUKQVyKsewRN96bH-ppWJ3vpbLjVwQqdVs7tbUZzFERDcaTKH5TN-uF9ZXh7fgLypCSFi_eDhT4pxAo1iefBBByTGPGSZoUTaacDhM=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Ga1ZqbHBMVjlXTm1KU1VXTlRWa1JIZDFGVU5WRRAB",
@@ -108,7 +110,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "5 months ago",
+        "date": "6 months ago",
+        "iso_date_of_last_edit": "2026-05-31T09:47:42Z",
         "snippet": "Bedankt voor deze mooie review Richard! 🙏\nSuper om te lezen dat je het hele proces, van intake tot het eindresultaat, zo positief hebt ervaren. Ik vind het belangrijk om goed naar de wensen van mijn klanten te luisteren en samen tot het beste ontwerp te komen. Fijn dat je dat hebt gewaardeerd. Bedankt voor je vertrouwen en de aanbeveling. Ik zie je graag weer terug in de shop voor een volgend project! 👊😊",
         "extracted_snippet": {
           "original": "Bedankt voor deze mooie review Richard! 🙏\nSuper om te lezen dat je het hele proces, van intake tot het eindresultaat, zo positief hebt ervaren. Ik vind het belangrijk om goed naar de wensen van mijn klanten te luisteren en samen tot het beste ontwerp te komen. Fijn dat je dat hebt gewaardeerd. Bedankt voor je vertrouwen en de aanbeveling. Ik zie je graag weer terug in de shop voor een volgend project! 👊😊",
@@ -124,11 +127,11 @@
       "iso_date": "2026-02-10T12:26:32Z",
       "iso_date_of_last_edit": "2026-02-10T12:26:32Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLfc76VdbiasjH287x2zHSpu_UGhz1JfDu229cxIFGHU0mr0lq4YwgZSqaoIxkZu4915mewogg-nmIC3RdfRz0c0YazxW4ttDoFEmTzsHQpOWLnIU0hDTXv619FD2nqoklFOBylz4MqJFUA=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLdrZ0qEI3MKscO9SNSpYBn3_zl610AkQYb6YJtwcXcDvsp3cK6XAc9Ur7keJqnmYcNzLKs3yl2JTdm-GXocOpB31ZnirxNmaASm6cRG9Ax5CvSCGhnxqC4lHGPSKXfTSd3-UD2XclF2Eo1V=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLcrKA_YfOgkNNxQZZgiu2MCesRbWkiMRxYNgdFQ6fFwbG-nLVsjw5mojEf2D1gc9SYcZkjjEmh4W4CBUJ4eOQUpVtnRaiCFqfpYGWcBOCIsFRw3E1UYXgQUWqmKiZ04Oxf67nprkoQcqGyO=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLe3ijrp0NmEQL-p-Q7jdKe23keuWRTF-CIlCWjrDy9sjhWOSoYkwTfP7ImkbfIze5UYuhwVyBQk39NkI_tGOsCgi43h5Hkhp_Zpen2jDbcnHv_CkCxGFMOOzNkWPdblJKXenJ35LibormlA=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLcO2zqCmqhcwxKiGWHcvXvfoaTRpyrEAFeASeEQYXZ_ghawZak61GO69Y1k20g3RTrN1sk9vAvTNtbFzW5Z3A0EztjjljYyQ3mu4VDna_AJ5rKzVweOesHNX3F7Tf2OoaI1Ez8BOX9cMfLI=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcePBFbFQmS4-se4794GRzsoh-OUZztJQDck2_6AddJEXs6xFuNQMJuhfU7KcmXE4rr4IM5wjcUEWdm3PJHbWqY0daoJohwAPg5jLOq-MXcrL0PkCMulRH-Jcb05FpBMaHQ3EbKnAAajzM=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLc1znLLXZ5Tl4eO5hYyUEcxtrajFaqc47K9bO6DwWYWDy89baPzfUGhGHrGw_0-uriQWIU-KrPW4NioROtV812nNhuoupt5r6ucVLSluZxNgdR6JuhYqi2XkZ7_9PJsffi-yvh758SufiIp=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcl9Mhy3HRltNyAA9LJMO2CQUa2EyFsG5PqYhbzbWY2_dVdBf_NQnJPddtXRreyqzLDHT3a3KkdJkwiLbacwO3GICck80QH3expDmSQeGIwT95DeMKiW5FiI4jT3tJMr_E2U_x14l1RaFZh=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdwlP89ar3PDkA1DevON1jsVEsKxrf2r7EWtN6jHQAiSgSOZ6mZMkMVVnKDnpvw-Yl7W7HSA7EuWq9ooQD0Z5sqeyjGSeZZNkkAF4_24WXXaZ7IWwZWSvaCQGxxoPFuaZFolf08ke_TjPlX=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfKajUaE1KVkVOq4_Oy7CzX5L6C78MCoVjau7I3BsCbWnNbbTi3H-H5j0KmgCZuobexdKxt_anAYoLl-v6QKS5p6v6aOwReRbz69wXyRkHWt-w8VEgH85mFnWuxhPXMbEUwxPGQb1HsCah6=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWT0xYWmhTMkZZVEU1RFRrSkNiMkZQWW01Q1RXYxAB",
@@ -153,6 +156,7 @@
       "likes": 0,
       "response": {
         "date": "9 months ago",
+        "iso_date_of_last_edit": "2026-02-10T15:53:36Z",
         "snippet": "Dankjewel Hubert voor deze mooie woorden en het vertrouwen. Fijn om te horen dat je de intake, het contact en de sfeer zo prettig hebt ervaren. We doen dit werk met veel passie en het is geweldig als dat ook zo wordt gevoeld. Veel plezier met je tattoo en je bent altijd welkom bij Oottat Tattoo!\n\nGroetjes Guido\n\nOottat Tattoo",
         "extracted_snippet": {
           "original": "Dankjewel Hubert voor deze mooie woorden en het vertrouwen. Fijn om te horen dat je de intake, het contact en de sfeer zo prettig hebt ervaren. We doen dit werk met veel passie en het is geweldig als dat ook zo wordt gevoeld. Veel plezier met je tattoo en je bent altijd welkom bij Oottat Tattoo!\n\nGroetjes Guido\n\nOottat Tattoo",
@@ -162,6 +166,45 @@
     },
     {
       "position": 5,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21oWU9YbFdRVk5QTjBwclkzUk9NVFZuZGpCV1oxRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmhYOXlWQVNPN0prY3ROMTVndjBWZ1E%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "a week ago",
+      "iso_date": "2026-11-24T09:03:50Z",
+      "iso_date_of_last_edit": "2026-11-24T09:03:50Z",
+      "images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfiERLb1iX-vzbFeGKPhGO8JsafoCcb7u256A281O6-xeHgVZEaQokJ2EBzYjpR9Ob7pXZaciq7KLBrBdW3-TtzBMell7Qxylq5D32xCi_XVXjgNDLjcpjEhvKEbFqUWOW_jkwsYeFaaaY=k-no"
+      ],
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oWU9YbFdRVk5QTjBwclkzUk9NVFZuZGpCV1oxRRAB",
+      "user": {
+        "name": "Rowen Jonker",
+        "link": "https://www.google.com/maps/contrib/107115256458270908773/reviews?hl=en-US",
+        "contributor_id": "107115256458270908773",
+        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWCFpGi74NAGp-y7o7gcWcqtpIaf0PAOnluA4DMN6wBk2oosB7y=s64-c-rp-mo-br100",
+        "reviews": 9,
+        "photos": 11
+      },
+      "snippet": "Alles is gewoon goed, van eerste gesprek tot laaste lijntje was het perfect en guido is harstikke aardig en sociaal je kan lekker kletsen terwijl hij een harstikke mooie tattoo voor je neerzet heel erg bedankt guido!",
+      "extracted_snippet": {
+        "original": "Alles is gewoon goed, van eerste gesprek tot laaste lijntje was het perfect en guido is harstikke aardig en sociaal je kan lekker kletsen terwijl hij een harstikke mooie tattoo voor je neerzet heel erg bedankt guido!",
+        "translated": "Everything is just good; from the first conversation to the last line it was perfect, and Guido is really nice and sociable. You can have a nice chat while he creates a really beautiful tattoo for you. Thank you very much, Guido!"
+      },
+      "details": {
+        "price": "€600–700"
+      },
+      "likes": 0,
+      "response": {
+        "date": "a week ago",
+        "iso_date_of_last_edit": "2026-11-24T21:27:06Z",
+        "snippet": "Thanks voor je leuke berichtje! Ik doe er altijd mijn uiterste best voor! Tot je volgende ;) !",
+        "extracted_snippet": {
+          "original": "Thanks voor je leuke berichtje! Ik doe er altijd mijn uiterste best voor! Tot je volgende ;) !",
+          "translated": "Thanks for your nice message! I always do my very best! Until your next time ;) !"
+        }
+      }
+    },
+    {
+      "position": 6,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsRVJUVlNOMHcyVlVaeWNsUjFkRko1YldJNFJrRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOklERTVSN0w2VUZyclR1dFJ5bWI4RkE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "a month ago",
@@ -185,6 +228,7 @@
       "likes": 0,
       "response": {
         "date": "a month ago",
+        "iso_date_of_last_edit": "2026-10-21T13:23:52Z",
         "snippet": "Wat super aardig Martin! Goed om te horen, hier doe ik mijn uiterste best voor. Tot de volgende keer 👍",
         "extracted_snippet": {
           "original": "Wat super aardig Martin! Goed om te horen, hier doe ik mijn uiterste best voor. Tot de volgende keer 👍",
@@ -193,14 +237,14 @@
       }
     },
     {
-      "position": 6,
+      "position": 7,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205SWVqQk1jV3BGZVhkalJtNUtSVEpNTkRGRlozYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOm9IejBMcWpFeXdjRm5KRTJMNDFFZ3c%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "4 months ago",
+      "date": "5 months ago",
       "iso_date": "2026-06-26T16:12:08Z",
       "iso_date_of_last_edit": "2026-06-26T16:12:08Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLcVHH9q719iN6-oxMiytvObfm0XZcQ_YPOc77RtHn0lhdwHDUOe-ZVZrvGBqT4zJO1UgPBW30RPgWubTHJx6kZr1F6wsN6JB2eyms5c2sjyE2IBl7p37DtkekLzm_SsYoxIIcsewm1gifk=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLegUlWDrlOdTGiZue5saEE1nwJxSfLepCbKIe_QHnmQHAai3_g9-212rFhGxdPvhYk9Y24kUdJeGByNv_aDkGwZnFvPuvnossltrcBCC5OAD9HmWzvcqAjdpQ6qY5_JsIo-O-PVukwYjCA=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205SWVqQk1jV3BGZVhkalJtNUtSVEpNTkRGRlozYxAB",
@@ -223,7 +267,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "4 months ago",
+        "date": "5 months ago",
+        "iso_date_of_last_edit": "2026-06-26T20:31:31Z",
         "snippet": "Bedankt voor je mooie review, Kelly!\n\n Wat fijn om te horen dat je zo tevreden bent met je nieuwe tattoo.\n\n Bij Oottat Tattoo in Assendelft staan kwaliteit, hygiëne en persoonlijke aandacht altijd voorop. Ik neem graag de tijd om iedere tattoo tot in de kleinste details perfect af te werken. \nBedankt voor je vertrouwen en heel veel plezier met je tattoo. \n\nJe bent altijd weer welkom!",
         "extracted_snippet": {
           "original": "Bedankt voor je mooie review, Kelly!\n\n Wat fijn om te horen dat je zo tevreden bent met je nieuwe tattoo.\n\n Bij Oottat Tattoo in Assendelft staan kwaliteit, hygiëne en persoonlijke aandacht altijd voorop. Ik neem graag de tijd om iedere tattoo tot in de kleinste details perfect af te werken. \nBedankt voor je vertrouwen en heel veel plezier met je tattoo. \n\nJe bent altijd weer welkom!",
@@ -232,14 +277,14 @@
       }
     },
     {
-      "position": 7,
+      "position": 8,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kVFoyZDRORkpoVlU5bFdFb3laRkZUV21Ob1VHYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOndTZ2d4NFJhVU9lWEoyZFFTWmNoUGc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "a month ago",
       "iso_date": "2026-10-22T10:05:36Z",
       "iso_date_of_last_edit": "2026-10-22T10:05:36Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLdDZkmEMQFqAxTKFcwGyhv52ZBXLVdSuEM9aK_I4-sIgAvb8nlpQDx6hzoGjMp7JdJ70faBoSe7XerCeZc2dXZW2ra3JpuMa3QxMTGKSqA2GPhMqmh9hHWHV33sPYHwn3bIz5nRO8iGJMs=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcU2WJsuctJ-WpykfTzfLgeGnTkWANPKgkpwVPkBDAw16hqEX0S888guAmYNThTdUCCY6K0WCgIYSZicq9uBGu3s7OG1AbGY7OR7bOjdLmOgWxd3BWdR9mndFlyBhZkHqaPvdLMdl1ZjW4=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kVFoyZDRORkpoVlU5bFdFb3laRkZUV21Ob1VHYxAB",
@@ -259,6 +304,7 @@
       "likes": 0,
       "response": {
         "date": "a month ago",
+        "iso_date_of_last_edit": "2026-10-23T18:32:15Z",
         "snippet": "Bedankt voor je mooie review, Petra! 😊 Super om te horen dat jullie zo tevreden zijn met jullie zussentattoo! Fijn dat we samen de laatste details hebben kunnen afstemmen om er een mooi geheel van te maken. Bedankt voor jullie vertrouwen en heel veel plezier met jullie tattoos! ",
         "extracted_snippet": {
           "original": "Bedankt voor je mooie review, Petra! 😊 Super om te horen dat jullie zo tevreden zijn met jullie zussentattoo! Fijn dat we samen de laatste details hebben kunnen afstemmen om er een mooi geheel van te maken. Bedankt voor jullie vertrouwen en heel veel plezier met jullie tattoos! ",
@@ -267,7 +313,7 @@
       }
     },
     {
-      "position": 8,
+      "position": 9,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25KbVdFdzJTR0o2Ykc5Tk1XeEhRMHRqYzJab2RuYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOnJmWEw2SGJ6bG9NMWxHQ0tjc2Zodnc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "4 months ago",
@@ -299,6 +345,7 @@
       "likes": 0,
       "response": {
         "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-07-05T08:46:30Z",
         "snippet": "Bedankt voor je mooie woorden en het vertrouwen! Het doet me goed om te horen dat je tevreden bent met zowel de tattoo als de ervaring. Ik zie je graag snel terug om je volgende ideeën uit te werken.",
         "extracted_snippet": {
           "original": "Bedankt voor je mooie woorden en het vertrouwen! Het doet me goed om te horen dat je tevreden bent met zowel de tattoo als de ervaring. Ik zie je graag snel terug om je volgende ideeën uit te werken.",
@@ -307,7 +354,7 @@
       }
     },
     {
-      "position": 9,
+      "position": 10,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21JNVgyVkVObFZXVERsVWQzbGlTVTlVUkVKdWFrRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmI5X2VENlVWTDlUd3liSU9UREJuakE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 months ago",
@@ -337,6 +384,7 @@
       "likes": 0,
       "response": {
         "date": "2 months ago",
+        "iso_date_of_last_edit": "2026-09-25T15:19:12Z",
         "snippet": "Bedankt voor je mooie review, Remco! Super om te horen dat je je op je gemak voelde en tevreden bent over de tattoo. Je bent altijd welkom voor de volgende! 😁\n\nGroetjes, Guido\nOottat Tattoo",
         "extracted_snippet": {
           "original": "Bedankt voor je mooie review, Remco! Super om te horen dat je je op je gemak voelde en tevreden bent over de tattoo. Je bent altijd welkom voor de volgende! 😁\n\nGroetjes, Guido\nOottat Tattoo",
@@ -345,14 +393,14 @@
       }
     },
     {
-      "position": 10,
+      "position": 1,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1M2EwSjROR2hsWTFWVVoxbDVVRTVQTkhCdlRsRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOk53a0J4NGhlY1VUZ1l5UE5PNHBvTlE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "a month ago",
       "iso_date": "2026-10-22T06:47:00Z",
       "iso_date_of_last_edit": "2026-10-22T06:47:00Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLdyj9oJpWABeCBZn4whKAG-lv_3Uu37_vryrieS1w-fZRd4nG6FXBbuyWfOxiXK11YfHWN33mrDq-gwT8JU4KqziSuXD8dFh6M-wNNcMsVchkX7H1hK2-qycVcNwVcVIU5LgKcRzY4plemY=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdTSIYXh-tNyVLKhbiLCX434wMOhhVZAVYPrfTUl0QVlIGR-9-szxB6_jc6BHW6kTGIWFWaQEJtrVVg5Q4Ev_SOrhgd0F49Vj9WQG2BO7CcgfdAwA9WTXFCiT_5fZcqpYEurqVYaXL2FE6o=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1M2EwSjROR2hsWTFWVVoxbDVVRTVQTkhCdlRsRRAB",
@@ -376,6 +424,7 @@
       "likes": 0,
       "response": {
         "date": "a month ago",
+        "iso_date_of_last_edit": "2026-10-23T18:30:56Z",
         "snippet": "Wat ontzettend leuk om te horen dat jullie zo blij zijn met het eindresultaat! 😍 Het was superleuk om samen met jullie de zussentattoo uit te werken en te zetten.Bedankt voor jullie vertrouwen en deze mooie review! Veel plezier met jullie tattoos!",
         "extracted_snippet": {
           "original": "Wat ontzettend leuk om te horen dat jullie zo blij zijn met het eindresultaat! 😍 Het was superleuk om samen met jullie de zussentattoo uit te werken en te zetten.Bedankt voor jullie vertrouwen en deze mooie review! Veel plezier met jullie tattoos!",
@@ -384,7 +433,7 @@
       }
     },
     {
-      "position": 1,
+      "position": 2,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGWE1rMWFWbkpuWkhOUFNVSlBhVjlUV1VwRmFVRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjFXMk1aVnJnZHNPSUJPaV9TWUpFaUE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "4 months ago",
@@ -408,6 +457,7 @@
       "likes": 0,
       "response": {
         "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-07-19T13:59:26Z",
         "snippet": "Bedankt voor deze mooie woorden Dylan! 🙏 Super om te horen dat je zo tevreden bent met zowel de tattoo als de hele ervaring. Ik vind het belangrijk om de tijd te nemen en kwaliteit te leveren, dus het is geweldig dat je dat hebt ervaren. Bedankt voor je vertrouwen en ik kijk ernaar uit om je volgende tattoo ook weer te mogen zetten. Tot de volgende! 👊",
         "extracted_snippet": {
           "original": "Bedankt voor deze mooie woorden Dylan! 🙏 Super om te horen dat je zo tevreden bent met zowel de tattoo als de hele ervaring. Ik vind het belangrijk om de tijd te nemen en kwaliteit te leveren, dus het is geweldig dat je dat hebt ervaren. Bedankt voor je vertrouwen en ik kijk ernaar uit om je volgende tattoo ook weer te mogen zetten. Tot de volgende! 👊",
@@ -416,7 +466,7 @@
       }
     },
     {
-      "position": 2,
+      "position": 3,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCUFNuaElNVmRmZGtwMVdqUlZZMHBJYnpaM1FYYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjBPSnhIMVdfdkp1WjRVY0pIbzZ3QXc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 months ago",
@@ -443,6 +493,7 @@
       "likes": 0,
       "response": {
         "date": "2 months ago",
+        "iso_date_of_last_edit": "2026-09-24T18:35:23Z",
         "snippet": "Goed om te horen Jeroen! Ik ga altijd voor het uiterste resultaat! \n\nBedankt voor je review! \n\nOottat tattoo!",
         "extracted_snippet": {
           "original": "Goed om te horen Jeroen! Ik ga altijd voor het uiterste resultaat! \n\nBedankt voor je review! \n\nOottat tattoo!",
@@ -451,7 +502,7 @@
       }
     },
     {
-      "position": 3,
+      "position": 4,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s4d2RYRnNWakJyVG0xV2QyZzFSRmw0UjNKMVRIYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOk8wdXFsVjBrTm1Wd2g1RFl4R3J1THc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "4 months ago",
@@ -480,6 +531,7 @@
       "likes": 0,
       "response": {
         "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-07-06T17:28:21Z",
         "snippet": "Bedankt voor je mooie review, Klaas! 🙏 Fijn om te horen dat je zo tevreden bent met zowel de ontwerpen als het eindresultaat. Ik vind het belangrijk om de tijd te nemen en samen tot een tattoo te komen die echt bij je past. Bedankt voor het vertrouwen en veel plezier met je tattoos. Je bent altijd van harte welkom bij Oottat Tattoo! 👊",
         "extracted_snippet": {
           "original": "Bedankt voor je mooie review, Klaas! 🙏 Fijn om te horen dat je zo tevreden bent met zowel de ontwerpen als het eindresultaat. Ik vind het belangrijk om de tijd te nemen en samen tot een tattoo te komen die echt bij je past. Bedankt voor het vertrouwen en veel plezier met je tattoos. Je bent altijd van harte welkom bij Oottat Tattoo! 👊",
@@ -488,15 +540,15 @@
       }
     },
     {
-      "position": 4,
+      "position": 5,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOcFdraGZVR3BFUTJweVZIRmxWQzFaT0VSVldIYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjNpWkhfUGpEQ2pyVHFlVC1ZOERVWHc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "3 months ago",
       "iso_date": "2026-08-18T20:12:39Z",
       "iso_date_of_last_edit": "2026-08-18T20:12:39Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLfCQ1EtTKAT8TY4HY2uLQasPIM72RYyTVZ0W6Jx48IOglJAMSJhhU0JT5xSZoEreMrmHMfK9wpu9ZtBuduWNVoJ1mKXLyEFYkBVM-FVCnIVYcUWvKMykz-wvADGBkDkkwbHPgwNEjkpEtKy=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLeTXTQrWC_T74TQ0T7NdBo90vuCW2UM66-9fq2pSoZ1FyBTTkQIRKIMnWyLmLyytzRHtSS0VWNAZA4S_tP7tWwGr3bbxyAiSdg6D5iAQJ7NJFGZwwhR6wWM9eTS0do-34Lw9jKNKEz9vs17=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdTjlxLWwyVh8RTrBTHxEc_qg5tsbk-rDcPvax_Tv-bAR7l4k2tLxYy_wfR8mlOFbZeA44nXWR4HPthwNlVQtseDWvc0VrRPlWdFsjfz0NWb1tEZogynvDNkfr-lUW3Qb39Dq_BuD66VL37=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLenAvcwNYJXpeD8lEqD4Hv7-EZbA-sw2RjKpN-DBLm4RxYVo2Bhh-9kr4PhvM3QSBmkbPaWHCsN5WKpXKmz2iPIw6SQTf7VU4glQVl2C16PfkRXCRLV_pG0j0R6iiDnexwUX8eNLHiSXC6J=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOcFdraGZVR3BFUTJweVZIRmxWQzFaT0VSVldIYxAB",
@@ -520,6 +572,7 @@
       "likes": 0,
       "response": {
         "date": "3 months ago",
+        "iso_date_of_last_edit": "2026-08-19T06:13:44Z",
         "snippet": "Bedankt Anja voor deze mooie review! 🙏\nSuperfijn om te horen dat je mijn advies, communicatie en manier van werken zo hebt ervaren. Ik vind het belangrijk om echt de tijd te nemen en samen tot een tattoo te komen waar je helemaal blij mee bent.\n\nHeel veel plezier met je tattoo en bedankt voor je vertrouwen\\! 😊\n\nGroetjes,\nGuido | OOTTAT Tattoo",
         "extracted_snippet": {
           "original": "Bedankt Anja voor deze mooie review! 🙏\nSuperfijn om te horen dat je mijn advies, communicatie en manier van werken zo hebt ervaren. Ik vind het belangrijk om echt de tijd te nemen en samen tot een tattoo te komen waar je helemaal blij mee bent.\n\nHeel veel plezier met je tattoo en bedankt voor je vertrouwen\\! 😊\n\nGroetjes,\nGuido | OOTTAT Tattoo",
@@ -528,10 +581,10 @@
       }
     },
     {
-      "position": 5,
+      "position": 6,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21Gd1kwczFabmRwY1ZGVlIyNDRkbmhwWVV4M2NtYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmFwY0s1ZndpcVFVR244dnhpYUx3cmc%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "3 weeks ago",
+      "date": "4 weeks ago",
       "iso_date": "2026-11-04T15:07:00Z",
       "iso_date_of_last_edit": "2026-11-04T15:07:00Z",
       "source": "Google",
@@ -557,7 +610,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "2 weeks ago",
+        "date": "3 weeks ago",
+        "iso_date_of_last_edit": "2026-11-05T15:27:14Z",
         "snippet": "Colet, wat zijn jullie een leuk stel! \n\nWat leuk dat je voor je eerste tattoo bij mij ben geweest. Ik doe altijd mijn uiterste best om mensen op hun gemak te stellen. En natuurlijk een prachtige tattoo te zetten! \n\nThnx! Groetjes Guido Oottat",
         "extracted_snippet": {
           "original": "Colet, wat zijn jullie een leuk stel! \n\nWat leuk dat je voor je eerste tattoo bij mij ben geweest. Ik doe altijd mijn uiterste best om mensen op hun gemak te stellen. En natuurlijk een prachtige tattoo te zetten! \n\nThnx! Groetjes Guido Oottat",
@@ -566,7 +620,7 @@
       }
     },
     {
-      "position": 6,
+      "position": 7,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21JM2JsRlVWamRpVUdKak4zQm1aRmRJWkVWTE1FRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmI3blFUVjdiUGJjN3BmZFdIZEVLMEE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "a month ago",
@@ -594,48 +648,11 @@
       "likes": 0,
       "response": {
         "date": "a month ago",
+        "iso_date_of_last_edit": "2026-10-25T20:04:50Z",
         "snippet": "Wat een mooie review, super bedankt voor je vertrouwen en de fijne woorden! 🙏🏼 Fijn om te horen dat je zo tevreden bent met het resultaat. Ik zie je graag terug voor je volgende tattoo! 😁\n\nGroetjes, Guido\nOottat Tattoo",
         "extracted_snippet": {
           "original": "Wat een mooie review, super bedankt voor je vertrouwen en de fijne woorden! 🙏🏼 Fijn om te horen dat je zo tevreden bent met het resultaat. Ik zie je graag terug voor je volgende tattoo! 😁\n\nGroetjes, Guido\nOottat Tattoo",
           "translated": "What a lovely review, thank you so much for your trust and the kind words! 🙏🏼 It's great to hear that you are so satisfied with the result. I look forward to seeing you again for your next tattoo! 😁\n\nBest regards, Guido\nOottat Tattoo"
-        }
-      }
-    },
-    {
-      "position": 7,
-      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2toTVRsRk5kbGRvUjJ0SGNVSTNkek5UYjJoeVMzYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOkhMTlFNdldoR2tHcUI3dzNTb2hyS3c%7C%7C?hl=en-US",
-      "rating": 5,
-      "date": "2 weeks ago",
-      "iso_date": "2026-11-06T15:51:35Z",
-      "iso_date_of_last_edit": "2026-11-06T15:51:35Z",
-      "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLfpmvtb_KZV1j2_jWaYvkIs8rN3dnEEYBKdTfSWVzxFvUkuQwepmhN31A6gotc3xqEnWZwPpjbKCloYNohBZBwWvJjKAA8sFuD0yig-HvV3FqnzP7q-fgLe69PvcCG3UUTGsSr9SyC_RmQ=k-no"
-      ],
-      "source": "Google",
-      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toTVRsRk5kbGRvUjJ0SGNVSTNkek5UYjJoeVMzYxAB",
-      "user": {
-        "name": "Ferry Schruijer",
-        "link": "https://www.google.com/maps/contrib/116135229757340266908/reviews?hl=en-US",
-        "contributor_id": "116135229757340266908",
-        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVVYwcCtZAqGMCko2QlpSb4cbnoZ62sIQHJVxu6d7RX_iVGvovB=s64-c-rp-mo-br100",
-        "reviews": 6,
-        "photos": 3
-      },
-      "snippet": "Een fijn luisterend oor. Super blij dat je deze tattoo heb gezet. Voor mij weer een afsluiting van mijn ongeluk",
-      "extracted_snippet": {
-        "original": "Een fijn luisterend oor. Super blij dat je deze tattoo heb gezet. Voor mij weer een afsluiting van mijn ongeluk",
-        "translated": "A good listener. Super happy that you did this tattoo. For me, it is closure again after my accident."
-      },
-      "details": {
-        "services": "Fine line tattoos, Tattoo design, Male tattoos, Figurative tattoos"
-      },
-      "likes": 0,
-      "response": {
-        "date": "2 weeks ago",
-        "snippet": "Thnx Ferry! Zeker weer een mooie afsluiting voor jou ongeluk. Ik wens je nogmaals veel sterkte in de toekomst. Maar dat gaat zonder twijfel lukken! \n\nGroeten Guido\n\nOottat",
-        "extracted_snippet": {
-          "original": "Thnx Ferry! Zeker weer een mooie afsluiting voor jou ongeluk. Ik wens je nogmaals veel sterkte in de toekomst. Maar dat gaat zonder twijfel lukken! \n\nGroeten Guido\n\nOottat",
-          "translated": "Thanks Ferry! Certainly another beautiful conclusion to your accident. Once again, I wish you strength for the future. But you will undoubtedly manage!\n\nRegards Guido\n\nOottat"
         }
       }
     },
@@ -647,7 +664,7 @@
       "iso_date": "2025-11-03T20:27:47Z",
       "iso_date_of_last_edit": "2025-11-03T20:27:47Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLfp9xc5zDQ1W4k3ODNR9z-aOGV7pb1UeqXYSAc0W-wgQD_GgKP9o2h7CC3Twhh_ttcFcWdFvoleGYLZSNg6mJ8sQ_AVwBVzFjt-TZbw96UvQLKsMgI7wFnz0DFCCVxw96cLuKJ2ryV_qgiU=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdr0azQm5tb_XDiqPbJNfWKPW_9Go5YRx2A9sf4F2hT6bkpXXc6R4CYyMJhQpjxn4CarcnFLN6uZr0h-T2K1dzgzAuSz_GejZw-vXqTidb9FfWc4sfC4ca00IngaGuSiQKAZGKrszD_jUo1=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GVWVGSlFObFZsU0daWGNVWjRNV1J2VlVSb1NsRRAB",
@@ -672,6 +689,7 @@
       "likes": 0,
       "response": {
         "date": "a year ago",
+        "iso_date_of_last_edit": "2025-11-04T16:30:27Z",
         "snippet": "Bedankt Gwen!\n\nWat goed om te horen. Ik doe mijn uiterste best, en dat blijf ik doen! \n\nMooi tattoo met een mooie betekenis!\n\nGroeten Guido\n\nOottat Tattoo",
         "extracted_snippet": {
           "original": "Bedankt Gwen!\n\nWat goed om te horen. Ik doe mijn uiterste best, en dat blijf ik doen! \n\nMooi tattoo met een mooie betekenis!\n\nGroeten Guido\n\nOottat Tattoo",
@@ -709,6 +727,7 @@
       "likes": 0,
       "response": {
         "date": "a month ago",
+        "iso_date_of_last_edit": "2026-10-23T18:33:43Z",
         "snippet": "Wat een ontzettend mooie review, Lisette!  Superfijn om te horen dat je zo tevreden bent met het ontwerp, het eindresultaat en de ervaring in de studio! Ik vind het belangrijk dat iedereen zich op zijn gemak voelt en met een mooie tattoo naar huis gaat. Bedankt voor je vertrouwen en heel veel plezier met je nieuwe tattoo! ",
         "extracted_snippet": {
           "original": "Wat een ontzettend mooie review, Lisette!  Superfijn om te horen dat je zo tevreden bent met het ontwerp, het eindresultaat en de ervaring in de studio! Ik vind het belangrijk dat iedereen zich op zijn gemak voelt en met een mooie tattoo naar huis gaat. Bedankt voor je vertrouwen en heel veel plezier met je nieuwe tattoo! ",
@@ -718,6 +737,45 @@
     },
     {
       "position": 10,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2toTVRsRk5kbGRvUjJ0SGNVSTNkek5UYjJoeVMzYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOkhMTlFNdldoR2tHcUI3dzNTb2hyS3c%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "3 weeks ago",
+      "iso_date": "2026-11-06T15:51:35Z",
+      "iso_date_of_last_edit": "2026-11-06T15:51:35Z",
+      "images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfRWzoNSCJVqhaBzvT4xVobhWfJFdfIb9beGdHb6QZoSm8IB41JG26JJNz0BGY0VnyuW9LRWS_0EPhjnQLc3lNUTFcDZCTSYTPR2W36BzUW7qecPvfdxmR31cgMjTP1-Ru2Qh1CS4xeVi4=k-no"
+      ],
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toTVRsRk5kbGRvUjJ0SGNVSTNkek5UYjJoeVMzYxAB",
+      "user": {
+        "name": "Ferry Schruijer",
+        "link": "https://www.google.com/maps/contrib/116135229757340266908/reviews?hl=en-US",
+        "contributor_id": "116135229757340266908",
+        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVVYwcCtZAqGMCko2QlpSb4cbnoZ62sIQHJVxu6d7RX_iVGvovB=s64-c-rp-mo-br100",
+        "reviews": 6,
+        "photos": 3
+      },
+      "snippet": "Een fijn luisterend oor. Super blij dat je deze tattoo heb gezet. Voor mij weer een afsluiting van mijn ongeluk",
+      "extracted_snippet": {
+        "original": "Een fijn luisterend oor. Super blij dat je deze tattoo heb gezet. Voor mij weer een afsluiting van mijn ongeluk",
+        "translated": "A good listener. Super happy that you did this tattoo. For me, it is closure again after my accident."
+      },
+      "details": {
+        "services": "Fine line tattoos, Tattoo design, Male tattoos, Figurative tattoos"
+      },
+      "likes": 0,
+      "response": {
+        "date": "3 weeks ago",
+        "iso_date_of_last_edit": "2026-11-06T16:43:15Z",
+        "snippet": "Thnx Ferry! Zeker weer een mooie afsluiting voor jou ongeluk. Ik wens je nogmaals veel sterkte in de toekomst. Maar dat gaat zonder twijfel lukken! \n\nGroeten Guido\n\nOottat",
+        "extracted_snippet": {
+          "original": "Thnx Ferry! Zeker weer een mooie afsluiting voor jou ongeluk. Ik wens je nogmaals veel sterkte in de toekomst. Maar dat gaat zonder twijfel lukken! \n\nGroeten Guido\n\nOottat",
+          "translated": "Thanks Ferry! Certainly another beautiful conclusion to your accident. Once again, I wish you strength for the future. But you will undoubtedly manage!\n\nRegards Guido\n\nOottat"
+        }
+      }
+    },
+    {
+      "position": 1,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kWldsQlNORkk1Y1hvM1drWXRPVU5LWjJoUVduYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOndZWlBSNFI5cXo3WkYtOUNKZ2hQWnc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "3 months ago",
@@ -743,7 +801,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "2 months ago",
+        "date": "3 months ago",
+        "iso_date_of_last_edit": "2026-08-28T15:41:10Z",
         "snippet": "Bedankt René voor je mooie review! Fijn om te horen dat je zo tevreden bent en de sfeer als ontspannen hebt ervaren. Heel veel plezier met je tattoo en graag tot de volgende keer! 🙏🏼",
         "extracted_snippet": {
           "original": "Bedankt René voor je mooie review! Fijn om te horen dat je zo tevreden bent en de sfeer als ontspannen hebt ervaren. Heel veel plezier met je tattoo en graag tot de volgende keer! 🙏🏼",
@@ -752,49 +811,47 @@
       }
     },
     {
-      "position": 1,
-      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Gc1lXcGlUMHBvY2s0dGJtSkxObVpXVlZSMWEwRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOnFsYWpiT0pock4tbmJLNmZWVVR1a0E%7C%7C?hl=en-US",
+      "position": 2,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGSFZqZEJSMnhRTm5ZM1RYcEpWRzVUYVc4d05XYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOlFHVjdBR2xQNnY3TXpJVG5TaW8wNWc%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "7 months ago",
-      "iso_date": "2026-04-15T11:53:47Z",
-      "iso_date_of_last_edit": "2026-04-15T11:53:47Z",
+      "date": "a week ago",
+      "iso_date": "2026-11-24T13:38:53Z",
+      "iso_date_of_last_edit": "2026-11-24T13:38:53Z",
       "source": "Google",
-      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Gc1lXcGlUMHBvY2s0dGJtSkxObVpXVlZSMWEwRRAB",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGSFZqZEJSMnhRTm5ZM1RYcEpWRzVUYVc4d05XYxAB",
       "user": {
-        "name": "Willem van der Goot",
-        "link": "https://www.google.com/maps/contrib/101991685154856645474/reviews?hl=en-US",
-        "contributor_id": "101991685154856645474",
-        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUvmyMDKZAIAWq7zAijjWWnJBTDrCBr4-LTQpBPHcsKpExxq8g=s64-c-rp-mo-br100",
-        "reviews": 1,
+        "name": "Tycho Schouwenaars",
+        "link": "https://www.google.com/maps/contrib/113745349903403397395/reviews?hl=en-US",
+        "contributor_id": "113745349903403397395",
+        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXltBQQnH6Gh6Tps1RHBEThDaWTqL8Otr019Pqr-8i1rA7rJfw=s64-c-rp-mo-br100",
+        "reviews": 7,
         "photos": 0
       },
-      "snippet": "De tatoo gezet op 1 april, erg op mijn gemak gesteld door Guido, veel gepraat samen over koetjes en kalfjes maar ook serieuze gesprekken gevoerd, zo goed als geen pijn gehad en hij staat er supermooi op, komt er een volgende is het bij Guido, nogmaals dank man",
+      "snippet": "Hele aardig en vakkundige artist. Warm welkom en denkt goed mee. Enorm tevreden !",
       "extracted_snippet": {
-        "original": "De tatoo gezet op 1 april, erg op mijn gemak gesteld door Guido, veel gepraat samen over koetjes en kalfjes maar ook serieuze gesprekken gevoerd, zo goed als geen pijn gehad en hij staat er supermooi op, komt er een volgende is het bij Guido, nogmaals dank man",
-        "translated": "Got the tattoo on April 1st, Guido made me feel very comfortable, we chatted a lot about this and that but also had serious conversations, felt practically no pain and it looks amazing, if I get another one, it will be with Guido, thanks again man"
-      },
-      "details": {
-        "services": "Tattoo cover-ups & reworkings"
+        "original": "Hele aardig en vakkundige artist. Warm welkom en denkt goed mee. Enorm tevreden !",
+        "translated": "Very nice and skilled artist. Warm welcome and very helpful. Extremely satisfied!"
       },
       "likes": 0,
       "response": {
-        "date": "6 months ago",
-        "snippet": "Willem! \n\nBedankt voor de review. Op de 77e van je (u) leeftijd vond ik het een eer om je eerste tattoo te zetten.\n\nEen portet van je geliefde die er helaas niet meer is.\n\nNogmaals bedankt voor het vertrouwen en de gezelligheid.\n\nGroetGuido",
+        "date": "a week ago",
+        "iso_date_of_last_edit": "2026-11-24T21:27:44Z",
+        "snippet": "Wat een leuk bericht! Je meissie is een bikkel ! Thanks man",
         "extracted_snippet": {
-          "original": "Willem! \n\nBedankt voor de review. Op de 77e van je (u) leeftijd vond ik het een eer om je eerste tattoo te zetten.\n\nEen portet van je geliefde die er helaas niet meer is.\n\nNogmaals bedankt voor het vertrouwen en de gezelligheid.\n\nGroetGuido",
-          "translated": "Willem!\n\nThanks for the review. At the age of 77, I considered it an honor to do your first tattoo.\n\nA portrait of your loved one who is sadly no longer with us.\n\nThanks again for the trust and the pleasant company.\n\nRegards, Guido"
+          "original": "Wat een leuk bericht! Je meissie is een bikkel ! Thanks man",
+          "translated": "What a nice message! Your girl is a trooper! Thanks man"
         }
       }
     },
     {
-      "position": 2,
+      "position": 3,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWRlIxY3RUVFpVYm5CeU5FazBkbGxmVDBjMVlYYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOkVFR1ctTTZUbnByNEk0dllfT0c1YXc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "5 months ago",
       "iso_date": "2026-06-20T13:16:46Z",
       "iso_date_of_last_edit": "2026-06-20T13:16:46Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLfX0LMIJN3uUgWw1C-wZazgVha7td5TwMX86LiIc7VrLLRTbqgyaMAWeaJKDbg9xqeGcwAzLB31jCcvcXb7-yBjjprugsWClDgA5dfxXzmB6zjftB-NOrQXvj31_NbQoeb-aYgk_zBF4hRH=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdigaMX-WAByjiFXP1q6NBbF_1Dbo5NwFvtbJvgJ1SvZGKeePTr96-4eMkqQUfw8hml6PYg0wAPByL-lMYOPa6ef1u5oNfI-Ywb_Wvn6mP35FKfqr8ZWyaHV1n6LD67o9StDI91kfntux07=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWRlIxY3RUVFpVYm5CeU5FazBkbGxmVDBjMVlYYxAB",
@@ -817,6 +874,7 @@
       "likes": 0,
       "response": {
         "date": "5 months ago",
+        "iso_date_of_last_edit": "2026-06-20T17:10:07Z",
         "snippet": "Bedankt voor je mooie woorden, Alex! Het was leuk om deze tattoo voor je te mogen zetten. Fijn om te horen dat je zo tevreden bent met het resultaat. Bedankt voor je vertrouwen en voor het delen van je ervaring. Je bent altijd welkom natuurlijk bij Oottat Tattoo! 👊😊",
         "extracted_snippet": {
           "original": "Bedankt voor je mooie woorden, Alex! Het was leuk om deze tattoo voor je te mogen zetten. Fijn om te horen dat je zo tevreden bent met het resultaat. Bedankt voor je vertrouwen en voor het delen van je ervaring. Je bent altijd welkom natuurlijk bij Oottat Tattoo! 👊😊",
@@ -825,14 +883,14 @@
       }
     },
     {
-      "position": 3,
+      "position": 4,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25wTmEwMURYekZ1YWtGQmFsTjZTMWRJU1ROUFlXYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOnpNa01DXzFuakFBalN6S1dISTNPYWc%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "4 weeks ago",
+      "date": "a month ago",
       "iso_date": "2026-10-27T14:39:53Z",
       "iso_date_of_last_edit": "2026-10-27T14:39:53Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLcBdXxtCBMy0t_yUhz9PPE438ZA6SIMYRsuhPoP0f7CvtUJ_GUb1PbiS9iRl3zkrUM1D3P8mSD543j4lIWg4oaP0AyFYPOgPVdVFLUGtFeSCYfGgPSwV0EPWUBs1Obeq3k-dpuZYfDurc4=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLernkRRVN8d0ArKZQiBG0iyu4YAXubAtErCgzOiay5_1JVm26rzxTkiaFwaqWlrqYxjoCcJPvuUtW_TlG87EKOeG46L2L0l3PXcTNE1wQFzoh9PmlSQfWzMk3jLIMo8XqMsOt1Udhs3K1A=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wTmEwMURYekZ1YWtGQmFsTjZTMWRJU1ROUFlXYxAB",
@@ -859,7 +917,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "4 weeks ago",
+        "date": "a month ago",
+        "iso_date_of_last_edit": "2026-10-28T07:47:46Z",
         "snippet": "Wat een top bericht! Voor mij was het natuurlijk super leuk om te doen. Leuke klant, leuke gesprekken en een top eind resultaat! \n\nGroetjes Guido",
         "extracted_snippet": {
           "original": "Wat een top bericht! Voor mij was het natuurlijk super leuk om te doen. Leuke klant, leuke gesprekken en een top eind resultaat! \n\nGroetjes Guido",
@@ -868,46 +927,10 @@
       }
     },
     {
-      "position": 4,
-      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pad2F6QlZjMUUxWHpaTWVVOHphVE4wTkhsbFRGRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjZwazBVc1E1XzZMeU8zaTN0NHllTFE%7C%7C?hl=en-US",
-      "rating": 5,
-      "date": "5 months ago",
-      "iso_date": "2026-06-18T19:57:58Z",
-      "iso_date_of_last_edit": "2026-06-18T19:57:58Z",
-      "source": "Google",
-      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pad2F6QlZjMUUxWHpaTWVVOHphVE4wTkhsbFRGRRAB",
-      "user": {
-        "name": "ricky de boer",
-        "link": "https://www.google.com/maps/contrib/101970075329521725412/reviews?hl=en-US",
-        "contributor_id": "101970075329521725412",
-        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLZid61QLv6sIkMxTN8dKTwGSe4_afMK6QaujcHvf-m_iAo2g=s64-c-rp-mo-br100",
-        "reviews": 2,
-        "photos": 0
-      },
-      "snippet": "Japanse thema met draak’ berg, en bloemen goeie tattoo artiest erg mee denkend, eindresultaat is mooi geworden, chille sfeer in de studio neemt goed de tijd en doet niks haastig of spoedig wel verdiende 5 sterren 🌟",
-      "extracted_snippet": {
-        "original": "Japanse thema met draak’ berg, en bloemen goeie tattoo artiest erg mee denkend, eindresultaat is mooi geworden, chille sfeer in de studio neemt goed de tijd en doet niks haastig of spoedig wel verdiende 5 sterren 🌟",
-        "translated": "Japanese theme with dragon, mountain, and flowers. Good tattoo artist, very thoughtful, the end result turned out beautifully, chill atmosphere in the studio, takes plenty of time and doesn't rush or do anything quickly. Well-deserved 5 stars 🌟"
-      },
-      "details": {
-        "price": "€500–600",
-        "services": "Sleeve tattoos"
-      },
-      "likes": 0,
-      "response": {
-        "date": "5 months ago",
-        "snippet": "Thanks man! Bedankt voor je mooie review! 🙏 Het was gezellig. Goed om te horen dat je blij bent! Hij is echt gaaf geworden.\n\nThanks voor het vertrouwen en tot snel! 👊",
-        "extracted_snippet": {
-          "original": "Thanks man! Bedankt voor je mooie review! 🙏 Het was gezellig. Goed om te horen dat je blij bent! Hij is echt gaaf geworden.\n\nThanks voor het vertrouwen en tot snel! 👊",
-          "translated": "Thanks man! Thanks for your nice review! 🙏 It was fun. Good to hear you're happy! It turned out really cool.\n\nThanks for the trust and see you soon! 👊"
-        }
-      }
-    },
-    {
       "position": 5,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWWWNGVnpSR3hFTWtwVlNsRjRhRzlQVFhOS1gzYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOkVYcFVzRGxEMkpVSlF4aG9PTXNKX3c%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "3 weeks ago",
+      "date": "a month ago",
       "iso_date": "2026-10-30T20:35:22Z",
       "iso_date_of_last_edit": "2026-10-30T20:35:22Z",
       "source": "Google",
@@ -931,7 +954,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "3 weeks ago",
+        "date": "a month ago",
+        "iso_date_of_last_edit": "2026-11-01T08:50:54Z",
         "snippet": "Priscilla! Wat een mooie review. Ik doe altijd mijn best voor zo een goed mogelijke service. \n\nGeniet van je mooie nieuwe tattoo met een mooie betekenis.\n\nGroeten Guido Oottat",
         "extracted_snippet": {
           "original": "Priscilla! Wat een mooie review. Ik doe altijd mijn best voor zo een goed mogelijke service. \n\nGeniet van je mooie nieuwe tattoo met een mooie betekenis.\n\nGroeten Guido Oottat",
@@ -941,36 +965,37 @@
     },
     {
       "position": 6,
-      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKclRIQnpiMmsyYkU1MFEzZEJURzVKUkhaVFZWRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjJrTHBzb2k2bE50Q3dBTG5JRHZTVVE%7C%7C?hl=en-US",
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Gc1lXcGlUMHBvY2s0dGJtSkxObVpXVlZSMWEwRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOnFsYWpiT0pock4tbmJLNmZWVVR1a0E%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "10 months ago",
-      "iso_date": "2026-01-06T19:29:16Z",
-      "iso_date_of_last_edit": "2026-01-06T19:29:16Z",
-      "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLezdWh_dd1tJJIip8Q65HlLBIpc0yEbA1YXspMDTYUiy55QW1FNzTNvzFi79fNbXRXOnaYYRpfcHKcG8DWTIwW5G5b_IiH0G_S8dsJqntXz2X8rS6gBs2Bg1nquq4YV9jGcCQav55L4K0NN=k-no"
-      ],
+      "date": "7 months ago",
+      "iso_date": "2026-04-15T11:53:47Z",
+      "iso_date_of_last_edit": "2026-04-15T11:53:47Z",
       "source": "Google",
-      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKclRIQnpiMmsyYkU1MFEzZEJURzVKUkhaVFZWRRAB",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Gc1lXcGlUMHBvY2s0dGJtSkxObVpXVlZSMWEwRRAB",
       "user": {
-        "name": "Dusty Vlottes",
-        "link": "https://www.google.com/maps/contrib/110573994465086694780/reviews?hl=en-US",
-        "contributor_id": "110573994465086694780",
-        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL47KPigTeuk6zUgRH04a15_P0beRZXUV3mX5_5JkxP0d3Nfg=s64-c-rp-mo-br100",
-        "reviews": 10,
-        "photos": 7
+        "name": "Willem van der Goot",
+        "link": "https://www.google.com/maps/contrib/101991685154856645474/reviews?hl=en-US",
+        "contributor_id": "101991685154856645474",
+        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUvmyMDKZAIAWq7zAijjWWnJBTDrCBr4-LTQpBPHcsKpExxq8g=s64-c-rp-mo-br100",
+        "reviews": 1,
+        "photos": 0
       },
-      "snippet": "Ben je opzoek naar een goeie tattoo artist?dan zit je hier goed!!\nGuido neemt de tijd voor je en luister naar de klant!\nEcht een aanrader.\nHij heeft bij mij me vriendje gezet buiten het feit om dat het goed gebeurd was het ok erg gezellig",
+      "snippet": "De tatoo gezet op 1 april, erg op mijn gemak gesteld door Guido, veel gepraat samen over koetjes en kalfjes maar ook serieuze gesprekken gevoerd, zo goed als geen pijn gehad en hij staat er supermooi op, komt er een volgende is het bij Guido, nogmaals dank man",
       "extracted_snippet": {
-        "original": "Ben je opzoek naar een goeie tattoo artist?dan zit je hier goed!!\nGuido neemt de tijd voor je en luister naar de klant!\nEcht een aanrader.\nHij heeft bij mij me vriendje gezet buiten het feit om dat het goed gebeurd was het ok erg gezellig",
-        "translated": "Looking for a good tattoo artist? Then you've come to the right place!\nGuido takes his time and listens to his clients!\nHighly recommended.\nHe did the tattoo for me and my boyfriend, and besides being excellent, it was also a lot of fun."
+        "original": "De tatoo gezet op 1 april, erg op mijn gemak gesteld door Guido, veel gepraat samen over koetjes en kalfjes maar ook serieuze gesprekken gevoerd, zo goed als geen pijn gehad en hij staat er supermooi op, komt er een volgende is het bij Guido, nogmaals dank man",
+        "translated": "Got the tattoo on April 1st, Guido made me feel very comfortable, we chatted a lot about this and that but also had serious conversations, felt practically no pain and it looks amazing, if I get another one, it will be with Guido, thanks again man"
+      },
+      "details": {
+        "services": "Tattoo cover-ups & reworkings"
       },
       "likes": 0,
       "response": {
-        "date": "10 months ago",
-        "snippet": "Dankjewel Dusty voor deze mooie review!\nSuper tof om te lezen dat je je zo op je gemak voelde en dat je blij bent met het resultaat. Ik neem graag de tijd voor mijn klanten, dus fijn dat dat zo is overgekomen. Je bent altijd welkom voor een volgende tattoo. 👊",
+        "date": "6 months ago",
+        "iso_date_of_last_edit": "2026-05-13T14:50:01Z",
+        "snippet": "Willem! \n\nBedankt voor de review. Op de 77e van je (u) leeftijd vond ik het een eer om je eerste tattoo te zetten.\n\nEen portet van je geliefde die er helaas niet meer is.\n\nNogmaals bedankt voor het vertrouwen en de gezelligheid.\n\nGroetGuido",
         "extracted_snippet": {
-          "original": "Dankjewel Dusty voor deze mooie review!\nSuper tof om te lezen dat je je zo op je gemak voelde en dat je blij bent met het resultaat. Ik neem graag de tijd voor mijn klanten, dus fijn dat dat zo is overgekomen. Je bent altijd welkom voor een volgende tattoo. 👊",
-          "translated": "Thank you, Dusty, for this lovely review!\nIt's great to hear you felt so comfortable and are happy with the results. I like to take my time with my clients, so I'm glad it came across that way. You're always welcome for another tattoo. 👊"
+          "original": "Willem! \n\nBedankt voor de review. Op de 77e van je (u) leeftijd vond ik het een eer om je eerste tattoo te zetten.\n\nEen portet van je geliefde die er helaas niet meer is.\n\nNogmaals bedankt voor het vertrouwen en de gezelligheid.\n\nGroetGuido",
+          "translated": "Willem!\n\nThanks for the review. At the age of 77, I considered it an honor to do your first tattoo.\n\nA portrait of your loved one who is sadly no longer with us.\n\nThanks again for the trust and the pleasant company.\n\nRegards, Guido"
         }
       }
     },
@@ -1003,6 +1028,7 @@
       "likes": 0,
       "response": {
         "date": "a year ago",
+        "iso_date_of_last_edit": "2025-11-03T20:47:27Z",
         "snippet": "Hey Marcel, super bedankt voor je mooie woorden en vertrouwen! 🙏\nHet was echt tof om samen aan je cover-up te werken en ik ben blij dat je er zo tevreden mee bent. Hopelijk tot snel voor het volgende project! 💪\nGroet, Guido – Oottat Tattoo\n",
         "extracted_snippet": {
           "original": "Hey Marcel, super bedankt voor je mooie woorden en vertrouwen! 🙏\nHet was echt tof om samen aan je cover-up te werken en ik ben blij dat je er zo tevreden mee bent. Hopelijk tot snel voor het volgende project! 💪\nGroet, Guido – Oottat Tattoo\n",
@@ -1012,6 +1038,79 @@
     },
     {
       "position": 8,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pad2F6QlZjMUUxWHpaTWVVOHphVE4wTkhsbFRGRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjZwazBVc1E1XzZMeU8zaTN0NHllTFE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "5 months ago",
+      "iso_date": "2026-06-18T19:57:58Z",
+      "iso_date_of_last_edit": "2026-06-18T19:57:58Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pad2F6QlZjMUUxWHpaTWVVOHphVE4wTkhsbFRGRRAB",
+      "user": {
+        "name": "ricky de boer",
+        "link": "https://www.google.com/maps/contrib/101970075329521725412/reviews?hl=en-US",
+        "contributor_id": "101970075329521725412",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLZid61QLv6sIkMxTN8dKTwGSe4_afMK6QaujcHvf-m_iAo2g=s64-c-rp-mo-br100",
+        "reviews": 2,
+        "photos": 0
+      },
+      "snippet": "Japanse thema met draak’ berg, en bloemen goeie tattoo artiest erg mee denkend, eindresultaat is mooi geworden, chille sfeer in de studio neemt goed de tijd en doet niks haastig of spoedig wel verdiende 5 sterren 🌟",
+      "extracted_snippet": {
+        "original": "Japanse thema met draak’ berg, en bloemen goeie tattoo artiest erg mee denkend, eindresultaat is mooi geworden, chille sfeer in de studio neemt goed de tijd en doet niks haastig of spoedig wel verdiende 5 sterren 🌟",
+        "translated": "Japanese theme with dragon, mountain, and flowers. Good tattoo artist, very thoughtful, the end result turned out beautifully, chill atmosphere in the studio, takes plenty of time and doesn't rush or do anything quickly. Well-deserved 5 stars 🌟"
+      },
+      "details": {
+        "price": "€500–600",
+        "services": "Sleeve tattoos"
+      },
+      "likes": 0,
+      "response": {
+        "date": "5 months ago",
+        "iso_date_of_last_edit": "2026-06-18T20:04:26Z",
+        "snippet": "Thanks man! Bedankt voor je mooie review! 🙏 Het was gezellig. Goed om te horen dat je blij bent! Hij is echt gaaf geworden.\n\nThanks voor het vertrouwen en tot snel! 👊",
+        "extracted_snippet": {
+          "original": "Thanks man! Bedankt voor je mooie review! 🙏 Het was gezellig. Goed om te horen dat je blij bent! Hij is echt gaaf geworden.\n\nThanks voor het vertrouwen en tot snel! 👊",
+          "translated": "Thanks man! Thanks for your nice review! 🙏 It was fun. Good to hear you're happy! It turned out really cool.\n\nThanks for the trust and see you soon! 👊"
+        }
+      }
+    },
+    {
+      "position": 9,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKclRIQnpiMmsyYkU1MFEzZEJURzVKUkhaVFZWRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjJrTHBzb2k2bE50Q3dBTG5JRHZTVVE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "10 months ago",
+      "iso_date": "2026-01-06T19:29:16Z",
+      "iso_date_of_last_edit": "2026-01-06T19:29:16Z",
+      "images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfJIyPdGCkMzXzY0ne228dY-wHGpS_NaVuRMryFpT87jPFQfmrHzoi09UuHAiTWaqWQW8EcPeHyl19Aq052_PVkv5q6VY-B0zIn1guI7twpfjFFiSn2DCgBViVNgbOXrDgjFyJ7XXI3wGeU=k-no"
+      ],
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKclRIQnpiMmsyYkU1MFEzZEJURzVKUkhaVFZWRRAB",
+      "user": {
+        "name": "Dusty Vlottes",
+        "link": "https://www.google.com/maps/contrib/110573994465086694780/reviews?hl=en-US",
+        "contributor_id": "110573994465086694780",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL47KPigTeuk6zUgRH04a15_P0beRZXUV3mX5_5JkxP0d3Nfg=s64-c-rp-mo-br100",
+        "reviews": 10,
+        "photos": 7
+      },
+      "snippet": "Ben je opzoek naar een goeie tattoo artist?dan zit je hier goed!!\nGuido neemt de tijd voor je en luister naar de klant!\nEcht een aanrader.\nHij heeft bij mij me vriendje gezet buiten het feit om dat het goed gebeurd was het ok erg gezellig",
+      "extracted_snippet": {
+        "original": "Ben je opzoek naar een goeie tattoo artist?dan zit je hier goed!!\nGuido neemt de tijd voor je en luister naar de klant!\nEcht een aanrader.\nHij heeft bij mij me vriendje gezet buiten het feit om dat het goed gebeurd was het ok erg gezellig",
+        "translated": "Looking for a good tattoo artist? Then you've come to the right place!\nGuido takes his time and listens to his clients!\nHighly recommended.\nHe did the tattoo for me and my boyfriend, and besides being excellent, it was also a lot of fun."
+      },
+      "likes": 0,
+      "response": {
+        "date": "10 months ago",
+        "iso_date_of_last_edit": "2026-01-06T19:45:15Z",
+        "snippet": "Dankjewel Dusty voor deze mooie review!\nSuper tof om te lezen dat je je zo op je gemak voelde en dat je blij bent met het resultaat. Ik neem graag de tijd voor mijn klanten, dus fijn dat dat zo is overgekomen. Je bent altijd welkom voor een volgende tattoo. 👊",
+        "extracted_snippet": {
+          "original": "Dankjewel Dusty voor deze mooie review!\nSuper tof om te lezen dat je je zo op je gemak voelde en dat je blij bent met het resultaat. Ik neem graag de tijd voor mijn klanten, dus fijn dat dat zo is overgekomen. Je bent altijd welkom voor een volgende tattoo. 👊",
+          "translated": "Thank you, Dusty, for this lovely review!\nIt's great to hear you felt so comfortable and are happy with the results. I like to take my time with my clients, so I'm glad it came across that way. You're always welcome for another tattoo. 👊"
+        }
+      }
+    },
+    {
+      "position": 10,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1S2RVNDRSMEUzVDJ0RFQzaDFaRjlITVdWVWNuYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOk5KdU44R0E3T2tDT3h1ZF9HMWVUcnc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "6 months ago",
@@ -1034,7 +1133,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "5 months ago",
+        "date": "6 months ago",
+        "iso_date_of_last_edit": "2026-05-31T09:49:33Z",
         "snippet": "Bedankt Tigo! 🙏 Super om te lezen dat je blij bent met het resultaat. Fijn dat ik je goed heb kunnen helpen om jouw idee werkelijkheid te maken. Bedankt voor je vertrouwen en graag tot de volgende keer! 😊👊",
         "extracted_snippet": {
           "original": "Bedankt Tigo! 🙏 Super om te lezen dat je blij bent met het resultaat. Fijn dat ik je goed heb kunnen helpen om jouw idee werkelijkheid te maken. Bedankt voor je vertrouwen en graag tot de volgende keer! 😊👊",
@@ -1043,7 +1143,7 @@
       }
     },
     {
-      "position": 9,
+      "position": 1,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t0UFZscHNRa1JWTjBwWmREWmxiMnd4TnpKSloyYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOktPVlpsQkRVN0pZdDZlb2wxNzJJZ2c%7C%7C?hl=en-US",
       "rating": 5,
       "date": "9 months ago",
@@ -1067,6 +1167,7 @@
       "likes": 0,
       "response": {
         "date": "9 months ago",
+        "iso_date_of_last_edit": "2026-02-10T15:54:44Z",
         "snippet": "Dankjewel Stephanie! Super bijzonder om zoiets persoonlijks als de namen van je kinderen te mogen zetten, dat vertrouwen waardeer ik enorm. Fijn dat je het meedenken en de sfeer in de shop zo hebt ervaren. Veel plezier met je tattoo en je bent natuurlijk altijd welkom. Tot de volgende keer!",
         "extracted_snippet": {
           "original": "Dankjewel Stephanie! Super bijzonder om zoiets persoonlijks als de namen van je kinderen te mogen zetten, dat vertrouwen waardeer ik enorm. Fijn dat je het meedenken en de sfeer in de shop zo hebt ervaren. Veel plezier met je tattoo en je bent natuurlijk altijd welkom. Tot de volgende keer!",
@@ -1075,14 +1176,14 @@
       }
     },
     {
-      "position": 10,
+      "position": 2,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOWFlYaE9URkYzUTFkMVJsazVSREkxVTB3eE0yYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOlNXYXhOTFF3Q1d1Rlk5RDI1U0wxM2c%7C%7C?hl=en-US",
       "rating": 5,
       "date": "6 months ago",
       "iso_date": "2026-05-18T14:18:07Z",
       "iso_date_of_last_edit": "2026-05-18T14:18:07Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLdCPJ8oIxheuE3kHj1gtLE6ZiwQtHX0l8bF4qpNqlDjZBXd2poP0TVGrauAopFJCb9ej761Tvlctn5vvJcJppimUKSAOfKSpIOsEQJyCypctdwrsERGduyAYglGRqkiUQG6RHkVqSBPL5w=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLd-2dow540lZtQjgvZptKon90oKkCiVjG4OAAhIKuFzbwnGY9UrTXkH6cxCBlImuP8bAGkm4F3Id7LNhDgM041e1kTFKhURB_YVWwWZEMO6WdsblUNQL2fyY-d47Puy1HDsQINuhq0QZz8=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOWFlYaE9URkYzUTFkMVJsazVSREkxVTB3eE0yYxAB",
@@ -1101,7 +1202,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "5 months ago",
+        "date": "6 months ago",
+        "iso_date_of_last_edit": "2026-05-31T09:48:40Z",
         "snippet": "Bedankt Cindy! 🙏 Leuk om te lezen dat je tevreden bent en dat alles naar wens is verlopen. Bedankt voor het vertrouwen en graag tot de volgende keer! 😊",
         "extracted_snippet": {
           "original": "Bedankt Cindy! 🙏 Leuk om te lezen dat je tevreden bent en dat alles naar wens is verlopen. Bedankt voor het vertrouwen en graag tot de volgende keer! 😊",
@@ -1110,42 +1212,7 @@
       }
     },
     {
-      "position": 1,
-      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNYamItc3J3RRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICXjb-srwE%7C%7C?hl=en-US",
-      "rating": 5,
-      "date": "2 years ago",
-      "iso_date": "2024-10-19T08:32:15Z",
-      "iso_date_of_last_edit": "2024-10-19T08:32:15Z",
-      "source": "Google",
-      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYamItc3J3RRAB",
-      "user": {
-        "name": "Niels van Veen",
-        "link": "https://www.google.com/maps/contrib/114315010813238541894/reviews?hl=en-US",
-        "contributor_id": "114315010813238541894",
-        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWD5m0A_UdF0egU6rbqGEjT0QQBPkuQCGmE4nd66FBBTHTAd3A=s64-c-rp-mo-br100",
-        "reviews": 12,
-        "photos": 0
-      },
-      "snippet": "Ik ben erg blij met mijn tattoo. Ik ben goed geholpen met zowel het ontwerp als de tattooage zetten zelf. Guido neemt de tijd voor je en kan goed tekenen en tattooeren. Ga zo door",
-      "extracted_snippet": {
-        "original": "Ik ben erg blij met mijn tattoo. Ik ben goed geholpen met zowel het ontwerp als de tattooage zetten zelf. Guido neemt de tijd voor je en kan goed tekenen en tattooeren. Ga zo door",
-        "translated": "I'm very happy with my tattoo. I received excellent help with both the design and the actual tattooing. Guido takes his time and is a good draftsman and tattoo artist. Keep up the good work!"
-      },
-      "details": {
-        "services": "Tattoos, Tattoo design"
-      },
-      "likes": 1,
-      "response": {
-        "date": "2 years ago",
-        "snippet": "Niels, thnx topper! Tot de volgende keer 👌👍",
-        "extracted_snippet": {
-          "original": "Niels, thnx topper! Tot de volgende keer 👌👍",
-          "translated": "Niels, thanks, you're a star! See you next time 👌👍"
-        }
-      }
-    },
-    {
-      "position": 2,
+      "position": 3,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21jMFN6VkJXblJ6Tm5OSlVUaFBWbDlDZEZwdGFHYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmc0SzVBWnRzNnNJUThPVl9CdFptaGc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "4 months ago",
@@ -1173,6 +1240,7 @@
       "likes": 0,
       "response": {
         "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-07-24T09:16:51Z",
         "snippet": "Bedankt voor de mooie review, Kim! ⭐️ Fijn om te horen dat jullie zo tevreden zijn. Het was leuk om deze tattoo voor je man te mogen zetten. Veel plezier ermee en jullie zijn altijd welkom! 🙏",
         "extracted_snippet": {
           "original": "Bedankt voor de mooie review, Kim! ⭐️ Fijn om te horen dat jullie zo tevreden zijn. Het was leuk om deze tattoo voor je man te mogen zetten. Veel plezier ermee en jullie zijn altijd welkom! 🙏",
@@ -1181,7 +1249,43 @@
       }
     },
     {
-      "position": 3,
+      "position": 4,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNYamItc3J3RRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICXjb-srwE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "2 years ago",
+      "iso_date": "2024-10-19T08:32:15Z",
+      "iso_date_of_last_edit": "2024-10-19T08:32:15Z",
+      "source": "Google",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYamItc3J3RRAB",
+      "user": {
+        "name": "Niels van Veen",
+        "link": "https://www.google.com/maps/contrib/114315010813238541894/reviews?hl=en-US",
+        "contributor_id": "114315010813238541894",
+        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWD5m0A_UdF0egU6rbqGEjT0QQBPkuQCGmE4nd66FBBTHTAd3A=s64-c-rp-mo-br100",
+        "reviews": 12,
+        "photos": 0
+      },
+      "snippet": "Ik ben erg blij met mijn tattoo. Ik ben goed geholpen met zowel het ontwerp als de tattooage zetten zelf. Guido neemt de tijd voor je en kan goed tekenen en tattooeren. Ga zo door",
+      "extracted_snippet": {
+        "original": "Ik ben erg blij met mijn tattoo. Ik ben goed geholpen met zowel het ontwerp als de tattooage zetten zelf. Guido neemt de tijd voor je en kan goed tekenen en tattooeren. Ga zo door",
+        "translated": "I'm very happy with my tattoo. I received excellent help with both the design and the actual tattooing. Guido takes his time and is a good draftsman and tattoo artist. Keep up the good work!"
+      },
+      "details": {
+        "services": "Tattoos, Tattoo design"
+      },
+      "likes": 1,
+      "response": {
+        "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-10-19T16:51:40Z",
+        "snippet": "Niels, thnx topper! Tot de volgende keer 👌👍",
+        "extracted_snippet": {
+          "original": "Niels, thnx topper! Tot de volgende keer 👌👍",
+          "translated": "Niels, thanks, you're a star! See you next time 👌👍"
+        }
+      }
+    },
+    {
+      "position": 5,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tORlVVOVhYMjUzYkd4UVZVcFpXVjh3WVZCWmFuYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOkNFUU9XX253bGxQVUpZWV8wYVBZanc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "5 months ago",
@@ -1211,6 +1315,7 @@
       "likes": 0,
       "response": {
         "date": "5 months ago",
+        "iso_date_of_last_edit": "2026-06-08T17:01:29Z",
         "snippet": "Super bedankt Den! 🙏 Mooi om te lezen. Bedankt voor het vertrouwen en de gezellige sessie. Volgende keer gaan we weer verder, tot dan! 👊",
         "extracted_snippet": {
           "original": "Super bedankt Den! 🙏 Mooi om te lezen. Bedankt voor het vertrouwen en de gezellige sessie. Volgende keer gaan we weer verder, tot dan! 👊",
@@ -1219,7 +1324,7 @@
       }
     },
     {
-      "position": 4,
+      "position": 6,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOcFEzUjBNWFEyTVRCdmQzZGpXbmgwVm5ac0xYYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjNpQ3R0MXQ2MTBvd3djWnh0VnZsLXc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 months ago",
@@ -1246,6 +1351,7 @@
       "likes": 0,
       "response": {
         "date": "2 months ago",
+        "iso_date_of_last_edit": "2026-09-24T18:36:26Z",
         "snippet": "Hoi Erika! \n\nThanks voor je berichtje! \nEn de prachtige tattoo 🙏\n\nGroet Guido\n\nOottat Tattoo",
         "extracted_snippet": {
           "original": "Hoi Erika! \n\nThanks voor je berichtje! \nEn de prachtige tattoo 🙏\n\nGroet Guido\n\nOottat Tattoo",
@@ -1254,7 +1360,7 @@
       }
     },
     {
-      "position": 5,
+      "position": 7,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sR1ZVaHZOMVZoVXpaRUxYWlFNV0ZHV2xRNFUzYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOnlGVUhvN1VhUzZELXZQMWFGWlQ4U3c%7C%7C?hl=en-US",
       "rating": 5,
       "date": "5 months ago",
@@ -1278,6 +1384,7 @@
       "likes": 0,
       "response": {
         "date": "5 months ago",
+        "iso_date_of_last_edit": "2026-06-13T14:30:55Z",
         "snippet": "Bedankt voor je fijne woorden en de 5 sterren! ⭐ Geweldig om te horen dat je eerste ervaring zo goed is bevallen. Je bent altijd van harte welkom bij Oottattoo!",
         "extracted_snippet": {
           "original": "Bedankt voor je fijne woorden en de 5 sterren! ⭐ Geweldig om te horen dat je eerste ervaring zo goed is bevallen. Je bent altijd van harte welkom bij Oottattoo!",
@@ -1286,7 +1393,7 @@
       }
     },
     {
-      "position": 6,
+      "position": 8,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNYalllYkN3EAE!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICXjYebCw%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
@@ -1313,6 +1420,7 @@
       "likes": 0,
       "response": {
         "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-10-19T08:30:47Z",
         "snippet": "Super Micheal! Altijd leuke sessies! Tot de volgende keer 👍",
         "extracted_snippet": {
           "original": "Super Micheal! Altijd leuke sessies! Tot de volgende keer 👍",
@@ -1321,14 +1429,14 @@
       }
     },
     {
-      "position": 7,
+      "position": 9,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNudWV2T3B3RRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICnuevOpwE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
       "iso_date": "2024-09-27T17:14:25Z",
       "iso_date_of_last_edit": "2024-09-27T17:14:25Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLcV75I5_Viuy_jOu5MgA8Z8EGfZ67na_Ps5FbNNRNnw1zoqG8oZyhBFBwxG-fLTWdvouDMgUZTo5Mnbo8e3S6HH_i2sqoc6E69w-lX2Er5WOshzD1sFkETCBXfcW8kuz8I8jEKV=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcHTNYPdimcyZru5dnqeY2dJ_mqmbfWcWQuvZafzguhD6IS5KkooFupRzSMogdpsyKu7z7_u6ncBnzFrNjTBu2MNeWYZ8XrtQsZ7B7d1N2PfkJebGoV8BRtJp75tigYxSddUlHZ=k-no"
       ],
       "source": "Google",
       "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNudWV2T3B3RRAB",
@@ -1352,6 +1460,7 @@
       "likes": 0,
       "response": {
         "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-09-29T19:58:00Z",
         "snippet": "Bedankt voor het vertrouwen!",
         "extracted_snippet": {
           "original": "Bedankt voor het vertrouwen!",
@@ -1360,14 +1469,14 @@
       }
     },
     {
-      "position": 8,
+      "position": 10,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNuMmZxYjlBRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICn2fqb9AE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
       "iso_date": "2024-09-27T14:31:59Z",
       "iso_date_of_last_edit": "2024-09-27T14:31:59Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLeGpj8-UnEx3yr7cfoRpUu0m1rf4BvveuY7mvXnuSdeWAV__qhmAz_MXcmNabRykEuYQbrDBBi-uViluiCuEwGPXWA6M5XhIW4L_BEVVmX_Yvrgxnn6pPY631dzyf98WrmwlpA=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLc9x-uQLxXYZvlTPthLSpHuSIuAbH983aYVWluWX57iSTUq30upaUTb5PT_QlOCbO1CmFxZC30Ipbb1WfpEF9k7_DjfTjA865N5gqIANBHQ91Nrtg-49OYkG6jW5iUJDHcDLTI=k-no"
       ],
       "source": "Google",
       "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNuMmZxYjlBRRAB",
@@ -1390,6 +1499,7 @@
       "likes": 0,
       "response": {
         "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-09-29T19:59:33Z",
         "snippet": "Super riekie bedankt!",
         "extracted_snippet": {
           "original": "Super riekie bedankt!",
@@ -1398,14 +1508,14 @@
       }
     },
     {
-      "position": 9,
+      "position": 1,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNYemFIZUFnEAE!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICXzaHeAg%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
       "iso_date": "2024-10-19T09:31:00Z",
       "iso_date_of_last_edit": "2024-10-19T09:31:00Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLe9Yv-uoWh_3X51VAJPkDYXU5p7jS2qICVtXbYfGv_D9B6Ga5gxGHeX3On4JcKDdxUJuM40L_82z4HcfRb-M20Nc4F-2TaXcn5Mu30BVXbQgcmvwoEnAxYU7XMoXYj4nMXdHNvsDg=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfpV7s_1_AkGL_xc6JxtwwXnJ6UW9jDgUyUDzsXipa15qRu3BPYiVzATmMHB5epIOqOUCt0beMSBxD3s11pKNb-EtkYEikbYWQFWeLKm7Ao6aXXeJsBQKQI3T4777JVKFzjElABsw=k-no"
       ],
       "source": "Google",
       "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNYemFIZUFnEAE",
@@ -1430,6 +1540,7 @@
       "likes": 0,
       "response": {
         "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-10-19T16:50:50Z",
         "snippet": "Thnx Joney! Je hebt de sessie super uitgezeten 😃 tot de volgende keer.",
         "extracted_snippet": {
           "original": "Thnx Joney! Je hebt de sessie super uitgezeten 😃 tot de volgende keer.",
@@ -1438,14 +1549,14 @@
       }
     },
     {
-      "position": 10,
+      "position": 2,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNudWR2czNnRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICnudvs3gE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
       "iso_date": "2024-09-27T17:16:13Z",
       "iso_date_of_last_edit": "2024-09-27T17:16:13Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLcRcjMDz-ii9LUny18u_8ShZ5oVgzBR0pA1P2LPx0a5QJSTFhWQvCjYij5dhtSorgtzieR1D8F9MLodNviZf_NUq4db-zqFRpRBG1fBvgF-uvJj-qD_mElY47-M0ynaxxwnN4s=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeiURpKo2oEcsqJIuxLIndWLLNfzmmSlkMjK-9W0cwi2XR2Txg6OuyF9860WKXviVZytPSczhaIOSfUXEDKBeM9X8XiFD7cXJ8Tpe9xKe9WVE3f2VJYKbHXLvLVCUThR0rQFHY=k-no"
       ],
       "source": "Google",
       "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNudWR2czNnRRAB",
@@ -1468,6 +1579,7 @@
       "likes": 0,
       "response": {
         "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-09-29T19:58:45Z",
         "snippet": "Dankjewel deborah! ",
         "extracted_snippet": {
           "original": "Dankjewel deborah! ",
@@ -1476,7 +1588,7 @@
       }
     },
     {
-      "position": 1,
+      "position": 3,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNYalp1WFBnEAE!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICXjZuXPg%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
@@ -1500,6 +1612,7 @@
       "likes": 0,
       "response": {
         "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-10-19T08:29:19Z",
         "snippet": "Thnx Mike! Was gezellig tot de volgende keer 🙏👍",
         "extracted_snippet": {
           "original": "Thnx Mike! Was gezellig tot de volgende keer 🙏👍",
@@ -1508,14 +1621,14 @@
       }
     },
     {
-      "position": 2,
+      "position": 4,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNYaloyX21BRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICXjZ2_mAE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
       "iso_date": "2024-10-19T08:03:54Z",
       "iso_date_of_last_edit": "2024-10-19T08:03:54Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLcGR7G4H0YUzmj4Ym5AMfgSgh6vRZqf8d1EQjHI4dXPGdUhDn_aVYrqVmJz5zZe--_clb-vgioVO7ks8UpGFVe_EHq5nNPdlcMKIYrJKjDscy3xUuhUwHy5lU5n58lI27dp48nS=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcUyn0CODsyDJ44Fgv4zGAF6Ovfw-ad5fYbRagu3co3T4oLmovSIQzYEtYv3Gy17crc0Jf6DBS6Yqzhi7PKMnYfANC-RFObqGRilGNC0ZRQ4XXzUjV5Iu1C-GCOF5HKjEUyCXIw=k-no"
       ],
       "source": "Google",
       "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYaloyX21BRRAB",
@@ -1538,6 +1651,7 @@
       "likes": 0,
       "response": {
         "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-10-19T08:13:45Z",
         "snippet": "Bedankt Floran! Tot de volgende keer 👍🌴",
         "extracted_snippet": {
           "original": "Bedankt Floran! Tot de volgende keer 👍🌴",
@@ -1546,7 +1660,7 @@
       }
     },
     {
-      "position": 3,
+      "position": 5,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNuMmRUeUdREAE!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgICn2dTyGQ%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
@@ -1570,6 +1684,7 @@
       "likes": 0,
       "response": {
         "date": "2 years ago",
+        "iso_date_of_last_edit": "2024-09-27T14:32:45Z",
         "snippet": "Danny het was gezellig! En ik ben erg blij dat je tevreden ben. Tot over 3 maanden voor de volgende afspraak!",
         "extracted_snippet": {
           "original": "Danny het was gezellig! En ik ben erg blij dat je tevreden ben. Tot over 3 maanden voor de volgende afspraak!",
@@ -1578,7 +1693,7 @@
       }
     },
     {
-      "position": 4,
+      "position": 6,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURYNU1mOWRBEAE!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CIHM0ogKEICAgIDX5Mf9dA%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 years ago",
@@ -1602,6 +1717,7 @@
       "likes": 0,
       "response": {
         "date": "a year ago",
+        "iso_date_of_last_edit": "2025-11-04T16:30:51Z",
         "snippet": "Bedankt Tessa! Tot de volgende keer!",
         "extracted_snippet": {
           "original": "Bedankt Tessa! Tot de volgende keer!",
@@ -1610,15 +1726,15 @@
       }
     },
     {
-      "position": 5,
+      "position": 7,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxTVpVOVFaRmxtTVhwNFVtNWpRMGt5UmsxVmNHYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOi1MZU9QZFlmMXp4Um5jQ0kyRk1VcGc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "a month ago",
       "iso_date": "2026-10-04T13:55:12Z",
       "iso_date_of_last_edit": "2026-10-04T13:55:12Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLf5WTMTuKLtFGrQ0kWOB3eZl35lhgtmQEMTKfleOZYI_Ufm5X5sKsHw0IJ4U5_T554Lsyck8rtM79DT03inuYH127ueD4R4oEwjkYO5LmtdvGqgfF3avRruOqbq_eR9Hr0m6SILtblCrVYo=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLfaO43BY1xbw7MEhKLfdhS7erTx4Ijgzg544rD_1rEseBHlseVfZi7o9jo32K6MQNlbq92n0wkvGbMar-kjoaVJ2IBlsuwPROGMnSRbPPnEItNx546wq_S7SeTNrDcpqnrYcVqYM1w5rl1M=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeTPcLJTaUtZ2uL4hmUxxqJIhQPClyKlYgh1SaNu2OgpIj6XripSCqi3RdDwA7nzwoD6gJJmrCBgA_WD1Y9ct5Fp5nGYojQM7FKKq0UFwO0_PFjiNwP8fti3mjKN-YzhuEx0CaxYPr3T6c-=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcHAtWBUFHACUGsLHVau1LkozmgqDVamuugalybTInSrsqJoQwf1AoYWJni_jfoIVEFxQZJ-CmFg9Ycmon48y4_RLBC6VDnjlAxZjwqlbvr4aGDg02sx9P9rN_DkxB-R3vW1W-k0UWZ3tUc=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxTVpVOVFaRmxtTVhwNFVtNWpRMGt5UmsxVmNHYxAB",
@@ -1636,6 +1752,7 @@
       "likes": 0,
       "response": {
         "date": "a month ago",
+        "iso_date_of_last_edit": "2026-10-05T15:29:04Z",
         "snippet": "Helemaal super! Bedankt! En tot de volgende keer. ",
         "extracted_snippet": {
           "original": "Helemaal super! Bedankt! En tot de volgende keer. ",
@@ -1644,14 +1761,14 @@
       }
     },
     {
-      "position": 6,
+      "position": 8,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poRFVXNHdkV1pXYmtzd1J6QkhZbFZ5TUZvd2VtYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjhDUW4wdWZWbkswRzBHYlVyMFowemc%7C%7C?hl=en-US",
       "rating": 5,
       "date": "2 months ago",
       "iso_date": "2026-09-05T12:47:57Z",
       "iso_date_of_last_edit": "2026-09-05T12:47:57Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLccfIISZCUb8eYF-SUHC5A9r2GDraPzYKd0LCWiN74RBcOUN0NslpD3nWtuf1q6HGFDH3yNfcl2l8ayA8_Auk7I9NUR7qIpMAlWIQhromfjMELeUhI511-hUHIVdNArmI8Cq2k974kp-JIF=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfcPGPerwvyWG0nOwzTnrVjfDozkAnlTGUVd6nfXmvPHbp5a74tAXr6MBWPjHJXWGkP8QCRfc0-t7BBZmmPPr1DF7QJu2ueQ5dqvIkEjdFcmhLHjKYBf6tKZfowjZWNxwSDI_a3Y8So5jt_=k-no"
       ],
       "source": "Google",
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poRFVXNHdkV1pXYmtzd1J6QkhZbFZ5TUZvd2VtYxAB",
@@ -1670,6 +1787,7 @@
       "likes": 0,
       "response": {
         "date": "2 months ago",
+        "iso_date_of_last_edit": "2026-09-05T13:51:44Z",
         "snippet": "Super dankjewel!! 🙏 ",
         "extracted_snippet": {
           "original": "Super dankjewel!! 🙏 ",
@@ -1678,7 +1796,7 @@
       }
     },
     {
-      "position": 7,
+      "position": 9,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOUFRUTjNlVTlOT1dVd01VUlBkblpIVm5GbFRGRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOjNPTTN3eU9NOWUwMURPdnZHVnFlTFE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "3 months ago",
@@ -1706,6 +1824,7 @@
       "likes": 0,
       "response": {
         "date": "3 months ago",
+        "iso_date_of_last_edit": "2026-08-13T04:43:47Z",
         "snippet": "Wat ontzettend leuk om te lezen, Brigitte! 🙏🏼\n\nSuper bedankt voor je mooie review en natuurlijk voor het vertrouwen in mij. Heel gaaf dat ik voor jou én je man meerdere tattoos heb mogen zetten, en natuurlijk Knabbel & Babbel! 😄\n\nFijn om te horen dat jullie je vanaf het moment van binnenkomst relaxed en vertrouwd voelen in de studio. Dat vind ik minstens zo belangrijk als het eindresultaat.\n\nHeel veel plezier met jullie tattoos en tot de volgende keer! 🖤\n\nGroetjes,\nGuido | OOTTAT Tattoo",
         "extracted_snippet": {
           "original": "Wat ontzettend leuk om te lezen, Brigitte! 🙏🏼\n\nSuper bedankt voor je mooie review en natuurlijk voor het vertrouwen in mij. Heel gaaf dat ik voor jou én je man meerdere tattoos heb mogen zetten, en natuurlijk Knabbel & Babbel! 😄\n\nFijn om te horen dat jullie je vanaf het moment van binnenkomst relaxed en vertrouwd voelen in de studio. Dat vind ik minstens zo belangrijk als het eindresultaat.\n\nHeel veel plezier met jullie tattoos en tot de volgende keer! 🖤\n\nGroetjes,\nGuido | OOTTAT Tattoo",
@@ -1714,7 +1833,7 @@
       }
     },
     {
-      "position": 8,
+      "position": 10,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21kS2NGRkRRMWhhVm1sd1EwTnlTVmxGYm1OTFpWRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmdKcFFDQ1haVmlwQ0NySVlFbmNLZVE%7C%7C?hl=en-US",
       "rating": 5,
       "date": "6 months ago",
@@ -1740,6 +1859,7 @@
       "likes": 0,
       "response": {
         "date": "6 months ago",
+        "iso_date_of_last_edit": "2026-05-13T14:47:47Z",
         "snippet": "Wat een super lieve review! \n\nHeel erg bedankt voor het vertrouwen en de gezellige sfeer tijdens de sessie. \n\nFijn om te horen dat jullie tevreden zijn! \n\nJullie waren top!\n\nHopelijk tot snel weer.\n\nMvg Guido! ",
         "extracted_snippet": {
           "original": "Wat een super lieve review! \n\nHeel erg bedankt voor het vertrouwen en de gezellige sfeer tijdens de sessie. \n\nFijn om te horen dat jullie tevreden zijn! \n\nJullie waren top!\n\nHopelijk tot snel weer.\n\nMvg Guido! ",
@@ -1748,77 +1868,125 @@
       }
     },
     {
-      "position": 9,
-      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGSFZqZEJSMnhRTm5ZM1RYcEpWRzVUYVc4d05XYxAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOlFHVjdBR2xQNnY3TXpJVG5TaW8wNWc%7C%7C?hl=en-US",
+      "position": 1,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21kS2NGRkRRMWhhVm1sd1EwTnlTVmxGYm1OTFpWRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmdKcFFDQ1haVmlwQ0NySVlFbmNLZVE%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "a day ago",
-      "iso_date": "2026-11-24T13:38:53Z",
-      "iso_date_of_last_edit": "2026-11-24T13:38:53Z",
+      "date": "6 months ago",
+      "iso_date": "2026-05-13T10:03:34Z",
+      "iso_date_of_last_edit": "2026-05-13T10:03:34Z",
       "source": "Google",
-      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGSFZqZEJSMnhRTm5ZM1RYcEpWRzVUYVc4d05XYxAB",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kS2NGRkRRMWhhVm1sd1EwTnlTVmxGYm1OTFpWRRAB",
       "user": {
-        "name": "Tycho Schouwenaars",
-        "link": "https://www.google.com/maps/contrib/113745349903403397395/reviews?hl=en-US",
-        "contributor_id": "113745349903403397395",
-        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXltBQQnH6Gh6Tps1RHBEThDaWTqL8Otr019Pqr-8i1rA7rJfw=s64-c-rp-mo-br100",
-        "reviews": 6,
+        "name": "Claudia Bodemeijer",
+        "link": "https://www.google.com/maps/contrib/112665049614614933696/reviews?hl=en-US",
+        "contributor_id": "112665049614614933696",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIkXAgR5RvdIkW5fREAp46Nu5ukqdVNg6tm80JmTS0RvV0-Uw=s64-c-rp-mo-br100",
+        "reviews": 5,
         "photos": 0
       },
-      "snippet": "Hele aardig en vakkundige artist. Warm welkom en denkt goed mee. Enorm tevreden !",
-      "extracted_snippet": {
-        "original": "Hele aardig en vakkundige artist. Warm welkom en denkt goed mee. Enorm tevreden !",
-        "translated": "Very nice and skilled artist. Warm welcome and very helpful. Extremely satisfied!"
+      "details": {
+        "services": "Fine line tattoos",
+        "requested_style": "Dunne lijnen en stukje eigen touch.. alles was mogelijk Guido denkt met je mee en geeft advies over bijv de plek op het lichaam",
+        "specialties": "Alle stijlen kunnen en fijne lijnen of dikker het is geen probleem en alles word keurig gezet..\nStelt je op je gemak en is erg relaxed",
+        "cleanliness": "De salon is strak netjes schoon fris en Guido werkt zeer netjes en schoon…",
+        "stylist": "Guido heeft meegedacht en is heel relaxed en chill.. zet hele mooi strakke tattoos wij gaan zeker terug komen super blij met hem en z’n lieve vrouw.. was super gezellig"
       },
       "likes": 0,
       "response": {
-        "date": "a day ago",
-        "snippet": "Wat een leuk bericht! Je meissie is een bikkel ! Thanks man",
+        "date": "6 months ago",
+        "iso_date_of_last_edit": "2026-05-13T14:47:47Z",
+        "snippet": "Wat een super lieve review! \n\nHeel erg bedankt voor het vertrouwen en de gezellige sfeer tijdens de sessie. \n\nFijn om te horen dat jullie tevreden zijn! \n\nJullie waren top!\n\nHopelijk tot snel weer.\n\nMvg Guido! ",
         "extracted_snippet": {
-          "original": "Wat een leuk bericht! Je meissie is een bikkel ! Thanks man",
-          "translated": "What a nice message! Your girl is a trooper! Thanks man"
+          "original": "Wat een super lieve review! \n\nHeel erg bedankt voor het vertrouwen en de gezellige sfeer tijdens de sessie. \n\nFijn om te horen dat jullie tevreden zijn! \n\nJullie waren top!\n\nHopelijk tot snel weer.\n\nMvg Guido! ",
+          "translated": "What a super sweet review!\n\nThank you very much for your trust and the pleasant atmosphere during the session.\n\nGood to hear that you are satisfied!\n\nYou guys were great!\n\nHopefully see you again soon.\n\nKind regards, Guido!"
         }
       }
     },
     {
-      "position": 10,
-      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21oWU9YbFdRVk5QTjBwclkzUk9NVFZuZGpCV1oxRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOmhYOXlWQVNPN0prY3ROMTVndjBWZ1E%7C%7C?hl=en-US",
+      "position": 2,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sSVNFNUpSMVJUUTNSWmRFRkVXRzU2TWpaaU4xRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOnlISE5JR1RTQ3RZdEFEWG56MjZiN1E%7C%7C?hl=en-US",
       "rating": 5,
       "date": "a day ago",
-      "iso_date": "2026-11-24T09:03:50Z",
-      "iso_date_of_last_edit": "2026-11-24T09:03:50Z",
+      "iso_date": "2026-12-01T15:40:03Z",
+      "iso_date_of_last_edit": "2026-12-01T15:40:03Z",
       "images": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLeI_y3JVWyx-5acab2-NDPxLEiZ2s2OPzMCoQVsGOy2Zkp1fGUEY3q1OxjDp39iARbpJ_Frb-P_8E1imiQMdTlqUM4gYyV_irWSuaDC_WRE8B4Dhp-Ov391pJuC7Ib3bEZ5H3AS4qoYdb8=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLc0O_U2kTaRwSKyGZCzgV18hSInF9DhxTxxoCLcS0J-HPDKJgbSIr2wajynFHQ8zW692nNA4L8CT87pXULNaBqKqKI2GAJoPgEFoaZN5bjTDVUnum1GvLWgFPZNe3PuGg7KiIu1xfkIgvPU=k-no"
       ],
       "source": "Google",
-      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oWU9YbFdRVk5QTjBwclkzUk9NVFZuZGpCV1oxRRAB",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sSVNFNUpSMVJUUTNSWmRFRkVXRzU2TWpaaU4xRRAB",
       "user": {
-        "name": "Rowen Jonker",
-        "link": "https://www.google.com/maps/contrib/107115256458270908773/reviews?hl=en-US",
-        "contributor_id": "107115256458270908773",
-        "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjWCFpGi74NAGp-y7o7gcWcqtpIaf0PAOnluA4DMN6wBk2oosB7y=s64-c-rp-mo-br100",
-        "reviews": 8,
-        "photos": 11
+        "name": "Robert De Gunst",
+        "link": "https://www.google.com/maps/contrib/107803949422317944478/reviews?hl=en-US",
+        "contributor_id": "107803949422317944478",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLF0go2uzO9ILkPm14Z7B5GALHOzq7s0dxbHhpBYMbEVFbuqQ=s64-c-rp-mo-br100",
+        "reviews": 2,
+        "photos": 1
       },
-      "snippet": "Alles is gewoon goed, van eerste gesprek tot laaste lijntje was het perfect en guido is harstikke aardig en sociaal je kan lekker kletsen terwijl hij een harstikke mooie tattoo voor je neerzet heel erg bedankt guido!",
+      "snippet": "Super gedaan mooier dan verwacht",
       "extracted_snippet": {
-        "original": "Alles is gewoon goed, van eerste gesprek tot laaste lijntje was het perfect en guido is harstikke aardig en sociaal je kan lekker kletsen terwijl hij een harstikke mooie tattoo voor je neerzet heel erg bedankt guido!",
-        "translated": "Everything is just good; from the first conversation to the last line it was perfect, and Guido is really nice and sociable. You can have a nice chat while he creates a really beautiful tattoo for you. Thank you very much, Guido!"
+        "original": "Super gedaan mooier dan verwacht",
+        "translated": "Super job, more beautiful than expected"
       },
       "details": {
-        "price": "€600–700"
+        "price": "€600–700",
+        "services": "Tattoo cover-ups & reworkings",
+        "service_duration": "4+ hr",
+        "atmosphere": "Cozy"
       },
       "likes": 0,
       "response": {
         "date": "a day ago",
-        "snippet": "Thanks voor je leuke berichtje! Ik doe er altijd mijn uiterste best voor! Tot je volgende ;) !",
+        "iso_date_of_last_edit": "2026-12-01T16:21:31Z",
+        "snippet": "Bedankt robert! Wij gaan altijd voor het beste resultaat! ",
         "extracted_snippet": {
-          "original": "Thanks voor je leuke berichtje! Ik doe er altijd mijn uiterste best voor! Tot je volgende ;) !",
-          "translated": "Thanks for your nice message! I always do my very best! Until your next time ;) !"
+          "original": "Bedankt robert! Wij gaan altijd voor het beste resultaat! ",
+          "translated": "Thanks Robert! We always strive for the best result!"
         }
       }
     },
     {
-      "position": 1,
+      "position": 3,
+      "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWNVFUSk9hVkZ5YzNVNVVVeGlUM1k0WVZOdldrRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOkV5QTJOaVFyc3U5UUxiT3Y4YVNvWkE%7C%7C?hl=en-US",
+      "rating": 5,
+      "date": "5 days ago",
+      "iso_date": "2026-11-27T17:24:19Z",
+      "iso_date_of_last_edit": "2026-11-27T17:24:19Z",
+      "source": "Google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWNVFUSk9hVkZ5YzNVNVVVeGlUM1k0WVZOdldrRRAB",
+      "user": {
+        "name": "Gino DiCorrado",
+        "link": "https://www.google.com/maps/contrib/111704088240168051687/reviews?hl=en-US",
+        "contributor_id": "111704088240168051687",
+        "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIhF_22kMJUEZwWlLsaE0nEkaBj9jhtYN7DvHu__TDb9kjHSg=s64-c-rp-mo-br100",
+        "reviews": 3,
+        "photos": 0
+      },
+      "snippet": "Afgelopen woensdag de vingerafdruk van mijn overleden vader in een bestaande tattoo bij laten zetten door Guido. Na goed advies met bepalen van plek en grote heeft hij hele mooie fijne lijnen gezet , 2 dagen verder wordt het steeds mooier. Ben er ontzettend blij . Dank",
+      "extracted_snippet": {
+        "original": "Afgelopen woensdag de vingerafdruk van mijn overleden vader in een bestaande tattoo bij laten zetten door Guido. Na goed advies met bepalen van plek en grote heeft hij hele mooie fijne lijnen gezet , 2 dagen verder wordt het steeds mooier. Ben er ontzettend blij . Dank",
+        "translated": "Last Wednesday, I had my late father's fingerprint added to an existing tattoo by Guido. After receiving good advice regarding the placement and size, he applied very beautiful, fine lines. Two days later, it is looking even better. I am incredibly happy with it. Thank you."
+      },
+      "details": {
+        "price": "€100–200",
+        "services": "Fine line tattoos",
+        "requested_style": "Fijne lijnen , vingerafdruk",
+        "specialties": "Fijne lijnen",
+        "cleanliness": "Alles schoon en netjes en lekkere kleine studio",
+        "stylist": "Guido"
+      },
+      "likes": 0,
+      "response": {
+        "date": "a day ago",
+        "iso_date_of_last_edit": "2026-12-01T16:25:28Z",
+        "snippet": "Gino , heel erg mooi betekenis en gebaar 🙏 Eerlijk advies is altijd belangrijk voor tattoos, zodat tattoos niet uitlopen of niet het gewenste resultaat heeft. \n\nBedankt voor je mooie review! ",
+        "extracted_snippet": {
+          "original": "Gino , heel erg mooi betekenis en gebaar 🙏 Eerlijk advies is altijd belangrijk voor tattoos, zodat tattoos niet uitlopen of niet het gewenste resultaat heeft. \n\nBedankt voor je mooie review! ",
+          "translated": "Gino, very beautiful meaning and gesture 🙏 Honest advice is always important for tattoos, so that tattoos don't bleed or result in the desired outcome.\n\nThanks for your lovely review!"
+        }
+      }
+    },
+    {
+      "position": 4,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205YU1qaFZRMk5tVWtwZlJHTjBTREpDVUZOalMxRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOm9aMjhVQ2NmUkpfRGN0SDJCUFNjS1E%7C%7C?hl=en-US",
       "rating": 5,
       "date": "4 months ago",
@@ -1837,6 +2005,7 @@
       "likes": 0,
       "response": {
         "date": "4 months ago",
+        "iso_date_of_last_edit": "2026-07-17T15:16:11Z",
         "snippet": "⭐️",
         "extracted_snippet": {
           "original": "⭐️"
@@ -1844,10 +2013,10 @@
       }
     },
     {
-      "position": 2,
+      "position": 5,
       "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tSRFJIZFFlbEZwTlVsblkzQmtkMEkzYm5wTGVWRRAB!2m1!1s0x0:0xa62f24a3a6176351!3m1!1s2@1:CAIQACodChtycF9oOkRDRHdQelFpNUlnY3Bkd0I3bnpLeVE%7C%7C?hl=en-US",
       "rating": 5,
-      "date": "7 months ago",
+      "date": "8 months ago",
       "iso_date": "2026-03-31T20:57:06Z",
       "iso_date_of_last_edit": "2026-03-31T20:57:06Z",
       "source": "Google",
@@ -1862,7 +2031,8 @@
       },
       "likes": 0,
       "response": {
-        "date": "7 months ago",
+        "date": "8 months ago",
+        "iso_date_of_last_edit": "2026-04-01T15:18:03Z",
         "snippet": "Bedankt voor de mooie review!\n\nGraag tot de volgende keer!",
         "extracted_snippet": {
           "original": "Bedankt voor de mooie review!\n\nGraag tot de volgende keer!",
